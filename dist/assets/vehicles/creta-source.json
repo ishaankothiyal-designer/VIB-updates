@@ -1,0 +1,21 @@
+{
+  "file": "2023_hyundai_creta.glb",
+  "sha256": "c3249a09babbfaa6c2d53e91a7731fdeb3ba6e24d8f045140fda0a64e0cc588c",
+  "source": "User-supplied /Users/a43125/Downloads/2023_hyundai_creta.glb",
+  "embeddedCredits": {
+    "author": "Ddiaz Design (https://sketchfab.com/ddiaz-design)",
+    "license": "CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)",
+    "source": "https://sketchfab.com/3d-models/2023-hyundai-creta-3cc28d4cf5574383b7dc030638ee6199",
+    "title": "2023 Hyundai Creta"
+  },
+  "adaptation": "Complete original hierarchy/materials retained, normalized to existing 4.6-unit car rig, native +z facing. Existing camera, yaw and scan timings retained; SUV fitted within detail column.",
+  "appearance": {
+    "paint": "Titan Grey visual approximation",
+    "bodyColor": "#585D60",
+    "metalness": 0.65,
+    "roughness": 0.27,
+    "trim": "Original black roof, glass, chrome and accents retained",
+    "shadow": "Layered underbody occlusion and four soft contact patches derived from tyre geometry",
+    "opening": "Lowered opening contact position from 61% to 68% of viewport height; original scan and detail timings retained"
+  }
+}

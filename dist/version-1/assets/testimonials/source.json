@@ -1,0 +1,27 @@
+{
+  "content": "Fictional names, locations and statements in the design prototype. The user requested removal of the visible preview note. No verification or real-customer endorsement is implied by the source assets.",
+  "portraits": "AI-generated fictional Indian profile portraits",
+  "generator": "image_gen",
+  "items": [
+    {
+      "file": "indian/aarav.png",
+      "generated_source": "/Users/a43125/.codex/generated_images/01a231cb-8a54-7173-8be6-cb1ab23dbde2/exec-d3a16729-9a8b-415e-bb52-94ac6ac2c585.png"
+    },
+    {
+      "file": "indian/neha.png",
+      "generated_source": "/Users/a43125/.codex/generated_images/01a231cb-8a54-7173-8be6-cb1ab23dbde2/exec-a9d3ea86-1a98-4ef3-8351-928887d246d6.png"
+    },
+    {
+      "file": "indian/rohan.png",
+      "generated_source": "/Users/a43125/.codex/generated_images/01a231cb-8a54-7173-8be6-cb1ab23dbde2/exec-8eb55936-c852-42c5-a50c-a0ff4edffd65.png"
+    },
+    {
+      "file": "indian/priya.png",
+      "generated_source": "/Users/a43125/.codex/generated_images/01a231cb-8a54-7173-8be6-cb1ab23dbde2/exec-b4c8a0dc-1723-478d-9906-30452adb04dd.png"
+    },
+    {
+      "file": "indian/vikram.png",
+      "generated_source": "/Users/a43125/.codex/generated_images/01a231cb-8a54-7173-8be6-cb1ab23dbde2/exec-a821fc62-c368-4be6-bac3-bb50ed3b8106.png"
+    }
+  ]
+}

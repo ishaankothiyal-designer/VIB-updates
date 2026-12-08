@@ -1,0 +1,7 @@
+{
+  "active_asset": "pos-receipt-outline.png",
+  "source": "User-supplied outline PNG, 03 December 2026",
+  "original_file": "codex-clipboard-8e0964aa-c447-418a-a0e2-f3b3d72587a0.png",
+  "presentation": "CSS crops separately layer the receipt behind the terminal; terminal lower half is cropped and receipt feeds upward.",
+  "previous_asset": "pos-receipt.png"
+}

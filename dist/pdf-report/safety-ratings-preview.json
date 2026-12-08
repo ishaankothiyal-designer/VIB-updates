@@ -1,0 +1,16 @@
+{
+  "illustrative": true,
+  "overall_rating": {
+    "stars": 3,
+    "maximum_stars": 5,
+    "provenance": "Illustrative overall-rating display requested for the design preview. This is not a published combined Global NCAP rating and is not calculated from the occupant category scores. No verified overall score is available for the report's exact model year and variant."
+  },
+  "recall_record": {
+    "record_id": "DEMO-RC-001",
+    "title": "Safety-system inspection campaign",
+    "action": "Inspection and software update completed at an authorised service centre.",
+    "completed_on": "14 Feb 2025",
+    "status": "Completed",
+    "provenance": "Fictional recall record for layout demonstration at the user's request. It does not represent a Hyundai recall announcement, a VIN match or a verified repair."
+  }
+}

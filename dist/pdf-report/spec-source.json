@@ -1,0 +1,1584 @@
+{
+  "hidden_source_text": [
+    {
+      "node_id": "1532:10119",
+      "hidden_texts": [
+        {
+          "id": "1532:10133",
+          "text": "Vehicle records"
+        },
+        {
+          "id": "1532:10135",
+          "text": "Section title line 2"
+        },
+        {
+          "id": "1532:10136",
+          "text": "Access detailed records of ownership, legal history, challans, and modifications to stay informed, ensure compliance, and manage your vehicle with confidence"
+        },
+        {
+          "id": "1567:34165",
+          "text": "2026"
+        },
+        {
+          "id": "1567:34166",
+          "text": "VIB"
+        },
+        {
+          "id": "1567:34167",
+          "text": "CERTIFIED"
+        }
+      ]
+    },
+    {
+      "node_id": "1532:9642",
+      "hidden_texts": []
+    },
+    {
+      "node_id": "1532:9817",
+      "hidden_texts": []
+    },
+    {
+      "node_id": "1532:9923",
+      "hidden_texts": []
+    },
+    {
+      "node_id": "1532:10032",
+      "hidden_texts": [
+        {
+          "id": "1567:36215",
+          "text": "2026"
+        },
+        {
+          "id": "1567:36216",
+          "text": "VIB"
+        },
+        {
+          "id": "1567:36217",
+          "text": "CERTIFIED"
+        }
+      ]
+    },
+    {
+      "node_id": "1826:510",
+      "hidden_texts": [
+        {
+          "id": "1826:520",
+          "text": "Vehicle records"
+        },
+        {
+          "id": "1826:522",
+          "text": "Section title line 2"
+        },
+        {
+          "id": "1826:523",
+          "text": "Access detailed records of ownership, legal history, challans, and modifications to stay informed, ensure compliance, and manage your vehicle with confidence"
+        },
+        {
+          "id": "1826:525",
+          "text": "Other services by"
+        }
+      ]
+    }
+  ],
+  "source_file_key": "ODVqeHOKoErQkpeb3fmSQN",
+  "source_page_id": "1532:4273",
+  "extracted_at": "2026-12-03",
+  "notes": [
+    "Exact visible source text is preserved. Hidden template headings and invisible stamp content are excluded.",
+    "Manufacturer specification pages use inconsistent sample facts relative to the Creta cover. Values are intentionally preserved; no verified vehicle lookup has been performed.",
+    "Source anomalies include ABS No; fuel tank capacity 24; Emission Standard BSIV; Body type Hatchback; Width 3840 mm; Seat upholstery 1800.",
+    "Page 17 source has no page number, but uses an interior thank-you/support/disclaimer design. Hidden other-services content is not user-visible in the source."
+  ],
+  "pages": [
+    {
+      "page": 12,
+      "id": "safety",
+      "node_id": "1532:10119",
+      "title": "Manufacturer specifications",
+      "description": "Features and specifications for this variant",
+      "highlights": [
+        [
+          "Power window",
+          "Front & rear"
+        ],
+        [
+          "Airbags",
+          "04"
+        ],
+        [
+          "Seating capacity",
+          "05"
+        ]
+      ],
+      "sections": [
+        {
+          "title": "Safety",
+          "headers": [
+            "Parameters",
+            "Metric"
+          ],
+          "rows": [
+            [
+              "Front Fog Lights",
+              "Yes"
+            ],
+            [
+              "ISOFIX-Child Seat Anchor Points",
+              "Yes"
+            ],
+            [
+              "Anti-lock Braking System (ABS)",
+              "No"
+            ],
+            [
+              "Central Locking",
+              "Keyless entry"
+            ],
+            [
+              "Rear Defogger",
+              "Yes"
+            ],
+            [
+              "Airbags",
+              "04"
+            ]
+          ]
+        },
+        {
+          "title": "Fuel & performance",
+          "headers": [
+            "Parameters",
+            "Metric"
+          ],
+          "rows": [
+            [
+              "Max power (bhp)",
+              "81.80"
+            ],
+            [
+              "Max torque (Nm)",
+              "114.7"
+            ],
+            [
+              "Fuel tank capacity (lit)",
+              "24"
+            ],
+            [
+              "Emission Standard",
+              "BSIV"
+            ]
+          ]
+        }
+      ],
+      "visible_source_text": [
+        {
+          "id": "1625:30635",
+          "text": "Vehicle",
+          "x": 51.230712890625,
+          "y": 798.50048828125,
+          "width": 26,
+          "height": 9
+        },
+        {
+          "id": "1625:30636",
+          "text": "Information",
+          "x": 51.230712890625,
+          "y": 807.50048828125,
+          "width": 40,
+          "height": 9
+        },
+        {
+          "id": "1625:30637",
+          "text": "Bureau",
+          "x": 51.230712890625,
+          "y": 816.50048828125,
+          "width": 25,
+          "height": 9
+        },
+        {
+          "id": "1542:28706",
+          "text": "12/17",
+          "x": 549,
+          "y": 803.50048828125,
+          "width": 26,
+          "height": 17
+        },
+        {
+          "id": "1532:10137",
+          "text": "Manufacturer specifications",
+          "x": 20,
+          "y": 32,
+          "width": 287,
+          "height": 25
+        },
+        {
+          "id": "1532:10138",
+          "text": "Features and specifications for this variant",
+          "x": 20,
+          "y": 61,
+          "width": 555,
+          "height": 18
+        },
+        {
+          "id": "1532:10144",
+          "text": "Power window",
+          "x": 48,
+          "y": 154,
+          "width": 142.3333282470703,
+          "height": 17
+        },
+        {
+          "id": "1532:10145",
+          "text": "Front & rear",
+          "x": 48,
+          "y": 175,
+          "width": 96,
+          "height": 20
+        },
+        {
+          "id": "1532:10149",
+          "text": "Airbags",
+          "x": 226.333251953125,
+          "y": 154,
+          "width": 142.33334350585938,
+          "height": 17
+        },
+        {
+          "id": "1532:10150",
+          "text": "04",
+          "x": 226.333251953125,
+          "y": 175,
+          "width": 23,
+          "height": 20
+        },
+        {
+          "id": "1532:10159",
+          "text": "Seating capacity",
+          "x": 404.666748046875,
+          "y": 154,
+          "width": 142.33334350585938,
+          "height": 17
+        },
+        {
+          "id": "1532:10160",
+          "text": "05",
+          "x": 404.666748046875,
+          "y": 175,
+          "width": 23,
+          "height": 20
+        },
+        {
+          "id": "1532:10164",
+          "text": "Safety",
+          "x": 66,
+          "y": 226,
+          "width": 46,
+          "height": 18
+        },
+        {
+          "id": "1532:10167",
+          "text": "Parameters",
+          "x": 44,
+          "y": 267,
+          "width": 60,
+          "height": 17
+        },
+        {
+          "id": "1532:10169",
+          "text": "Metric",
+          "x": 447,
+          "y": 267,
+          "width": 34,
+          "height": 17
+        },
+        {
+          "id": "1532:10171",
+          "text": "Front Fog Lights",
+          "x": 44,
+          "y": 300,
+          "width": 82,
+          "height": 17
+        },
+        {
+          "id": "1532:10173",
+          "text": "Yes",
+          "x": 447,
+          "y": 300,
+          "width": 18,
+          "height": 17
+        },
+        {
+          "id": "1532:10175",
+          "text": "ISOFIX-Child Seat Anchor Points",
+          "x": 44,
+          "y": 333,
+          "width": 164,
+          "height": 17
+        },
+        {
+          "id": "1532:10177",
+          "text": "Yes",
+          "x": 447,
+          "y": 333,
+          "width": 104,
+          "height": 17
+        },
+        {
+          "id": "1532:10179",
+          "text": "Anti-lock Braking System (ABS)",
+          "x": 44,
+          "y": 366,
+          "width": 158,
+          "height": 17
+        },
+        {
+          "id": "1532:10181",
+          "text": "No",
+          "x": 447,
+          "y": 366,
+          "width": 104,
+          "height": 17
+        },
+        {
+          "id": "1532:10183",
+          "text": "Central Locking",
+          "x": 44,
+          "y": 399,
+          "width": 79,
+          "height": 17
+        },
+        {
+          "id": "1532:10185",
+          "text": "Keyless entry",
+          "x": 447,
+          "y": 399,
+          "width": 104,
+          "height": 17
+        },
+        {
+          "id": "1532:10187",
+          "text": "Rear Defogger",
+          "x": 44,
+          "y": 432,
+          "width": 74,
+          "height": 17
+        },
+        {
+          "id": "1532:10189",
+          "text": "Yes",
+          "x": 447,
+          "y": 432,
+          "width": 104,
+          "height": 17
+        },
+        {
+          "id": "1532:10191",
+          "text": "Airbags",
+          "x": 44,
+          "y": 465,
+          "width": 39,
+          "height": 17
+        },
+        {
+          "id": "1532:10193",
+          "text": "04",
+          "x": 447,
+          "y": 465,
+          "width": 104,
+          "height": 17
+        },
+        {
+          "id": "1532:10197",
+          "text": "Fuel & performance",
+          "x": 66,
+          "y": 509,
+          "width": 145,
+          "height": 18
+        },
+        {
+          "id": "1532:10200",
+          "text": "Parameters",
+          "x": 44,
+          "y": 550,
+          "width": 60,
+          "height": 17
+        },
+        {
+          "id": "1532:10202",
+          "text": "Metric",
+          "x": 431,
+          "y": 550,
+          "width": 34,
+          "height": 17
+        },
+        {
+          "id": "1532:10204",
+          "text": "Max power (bhp)",
+          "x": 44,
+          "y": 583,
+          "width": 84,
+          "height": 17
+        },
+        {
+          "id": "1532:10206",
+          "text": "81.80",
+          "x": 431,
+          "y": 583,
+          "width": 27,
+          "height": 17
+        },
+        {
+          "id": "1532:10208",
+          "text": "Max torque (Nm)",
+          "x": 44,
+          "y": 616,
+          "width": 85,
+          "height": 17
+        },
+        {
+          "id": "1532:10210",
+          "text": "114.7",
+          "x": 431,
+          "y": 616,
+          "width": 104,
+          "height": 17
+        },
+        {
+          "id": "1532:10212",
+          "text": "Fuel tank capacity (lit)",
+          "x": 44,
+          "y": 649,
+          "width": 112,
+          "height": 17
+        },
+        {
+          "id": "1532:10214",
+          "text": "24",
+          "x": 431,
+          "y": 649,
+          "width": 104,
+          "height": 17
+        },
+        {
+          "id": "1532:10216",
+          "text": "Emission Standard",
+          "x": 44,
+          "y": 682,
+          "width": 94,
+          "height": 17
+        },
+        {
+          "id": "1532:10218",
+          "text": "BSIV",
+          "x": 431,
+          "y": 682,
+          "width": 104,
+          "height": 17
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "id": "entertainment",
+      "node_id": "1532:9642",
+      "title": "Entertainment & communication",
+      "highlights": [
+        [
+          "Instrument panel type",
+          "Analogue & digital"
+        ],
+        [
+          "360 degree camera",
+          "Yes"
+        ],
+        [
+          "Speaker brand",
+          "JBL"
+        ]
+      ],
+      "rows": [
+        [
+          "Infotainment system",
+          "Touch Screen"
+        ],
+        [
+          "Steering Mounted Controls",
+          "Yes"
+        ],
+        [
+          "GPS",
+          "Yes"
+        ],
+        [
+          "No. of speakers",
+          "04"
+        ],
+        [
+          "Smart Connectivity",
+          "Android Auto"
+        ],
+        [
+          "Entertainment Display Screen Size",
+          "08 in"
+        ],
+        [
+          "Multi-function Display Screen Size",
+          "08 in"
+        ]
+      ],
+      "visible_source_text": [
+        {
+          "id": "1625:30703",
+          "text": "Vehicle",
+          "x": 51.230712890625,
+          "y": 798.50048828125,
+          "width": 26,
+          "height": 9
+        },
+        {
+          "id": "1625:30704",
+          "text": "Information",
+          "x": 51.230712890625,
+          "y": 807.50048828125,
+          "width": 40,
+          "height": 9
+        },
+        {
+          "id": "1625:30705",
+          "text": "Bureau",
+          "x": 51.230712890625,
+          "y": 816.50048828125,
+          "width": 25,
+          "height": 9
+        },
+        {
+          "id": "1542:28715",
+          "text": "13/17",
+          "x": 549,
+          "y": 803.50048828125,
+          "width": 26,
+          "height": 17
+        },
+        {
+          "id": "1532:9653",
+          "text": "Entertainment & communication",
+          "x": 66,
+          "y": 55,
+          "width": 241,
+          "height": 18
+        },
+        {
+          "id": "1532:9658",
+          "text": "Instrument panel type",
+          "x": 48,
+          "y": 104,
+          "width": 142.3333282470703,
+          "height": 17
+        },
+        {
+          "id": "1532:9659",
+          "text": "Analogue & digital",
+          "x": 48,
+          "y": 125,
+          "width": 131,
+          "height": 18
+        },
+        {
+          "id": "1532:9662",
+          "text": "360 degree camera",
+          "x": 226.333251953125,
+          "y": 104,
+          "width": 142.33334350585938,
+          "height": 17
+        },
+        {
+          "id": "1532:9663",
+          "text": "Yes",
+          "x": 226.333251953125,
+          "y": 125,
+          "width": 26,
+          "height": 18
+        },
+        {
+          "id": "1532:9666",
+          "text": "Speaker brand",
+          "x": 404.66650390625,
+          "y": 104,
+          "width": 142.33334350585938,
+          "height": 17
+        },
+        {
+          "id": "1532:9667",
+          "text": "JBL",
+          "x": 404.66650390625,
+          "y": 125,
+          "width": 29,
+          "height": 18
+        },
+        {
+          "id": "1532:9798",
+          "text": "Multi-function Display Screen Size",
+          "x": 326.9609375,
+          "y": 559.71875,
+          "width": 104.0671615600586,
+          "height": 26
+        },
+        {
+          "id": "1532:9799",
+          "text": "08 in",
+          "x": 326.9609375,
+          "y": 588.048828125,
+          "width": 28,
+          "height": 14
+        },
+        {
+          "id": "1532:9801",
+          "text": "Infotainment system",
+          "x": 123.134765625,
+          "y": 353.857421875,
+          "width": 104.0671615600586,
+          "height": 13
+        },
+        {
+          "id": "1532:9802",
+          "text": "Touch Screen",
+          "x": 123.134765625,
+          "y": 369.1875,
+          "width": 76,
+          "height": 14
+        },
+        {
+          "id": "1532:9804",
+          "text": "Entertainment Display Screen Size",
+          "x": 204.61767578125,
+          "y": 559.71875,
+          "width": 90.86461639404297,
+          "height": 26
+        },
+        {
+          "id": "1532:9805",
+          "text": "08 in",
+          "x": 267.482421875,
+          "y": 588.048828125,
+          "width": 28,
+          "height": 14
+        },
+        {
+          "id": "1532:9806",
+          "text": "Steering Mounted Controls",
+          "x": 407.232421875,
+          "y": 332.78125,
+          "width": 105.45469665527344,
+          "height": 26.318668365478516
+        },
+        {
+          "id": "1532:9807",
+          "text": "Yes",
+          "x": 406.984375,
+          "y": 361.3515625,
+          "width": 20.338525772094727,
+          "height": 13.73147964477539
+        },
+        {
+          "id": "1532:9809",
+          "text": "GPS",
+          "x": 318.3046875,
+          "y": 361.71484375,
+          "width": 104.0671615600586,
+          "height": 13
+        },
+        {
+          "id": "1532:9810",
+          "text": "Yes",
+          "x": 318.3046875,
+          "y": 377.044921875,
+          "width": 21,
+          "height": 14
+        },
+        {
+          "id": "1532:9812",
+          "text": "No. of speakers",
+          "x": 274.234375,
+          "y": 324,
+          "width": 104.0671615600586,
+          "height": 13
+        },
+        {
+          "id": "1532:9813",
+          "text": "04",
+          "x": 274.234375,
+          "y": 339.330078125,
+          "width": 16,
+          "height": 14
+        },
+        {
+          "id": "1532:9815",
+          "text": "Smart Connectivity",
+          "x": 123.134765625,
+          "y": 535.36328125,
+          "width": 104.0671615600586,
+          "height": 13
+        },
+        {
+          "id": "1532:9816",
+          "text": "Android Auto",
+          "x": 123.134765625,
+          "y": 550.693359375,
+          "width": 74,
+          "height": 14
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "id": "interior",
+      "node_id": "1532:9817",
+      "title": "Interior & exterior",
+      "rows": [
+        [
+          "Daytime running\nlights (drl)",
+          "No"
+        ],
+        [
+          "Outside Rear View Mirrors (ORVM)",
+          "Auto-Fold"
+        ],
+        [
+          "Electrically Foldable Mirrors",
+          "Yes"
+        ],
+        [
+          "Wheels",
+          "Alloy"
+        ],
+        [
+          "Remote Trunk Release",
+          "No"
+        ],
+        [
+          "Automatic headlamps",
+          "No"
+        ],
+        [
+          "Sunroof/moonroof",
+          "Electric"
+        ],
+        [
+          "Rear wiper",
+          "Yes"
+        ]
+      ],
+      "visible_source_text": [
+        {
+          "id": "1626:30771",
+          "text": "Vehicle",
+          "x": 51.23095703125,
+          "y": 798.50048828125,
+          "width": 26,
+          "height": 9
+        },
+        {
+          "id": "1626:30772",
+          "text": "Information",
+          "x": 51.23095703125,
+          "y": 807.50048828125,
+          "width": 40,
+          "height": 9
+        },
+        {
+          "id": "1626:30773",
+          "text": "Bureau",
+          "x": 51.23095703125,
+          "y": 816.50048828125,
+          "width": 25,
+          "height": 9
+        },
+        {
+          "id": "1542:28724",
+          "text": "14/17",
+          "x": 549,
+          "y": 803.50048828125,
+          "width": 26,
+          "height": 17
+        },
+        {
+          "id": "1532:9828",
+          "text": "Interior & exterior",
+          "x": 66,
+          "y": 55,
+          "width": 134,
+          "height": 18
+        },
+        {
+          "id": "1532:9893",
+          "text": "Daytime running\nlights (drl)",
+          "x": 30.232421875,
+          "y": 385.6044921875,
+          "width": 74,
+          "height": 28
+        },
+        {
+          "id": "1532:9894",
+          "text": "No",
+          "x": 87.232421875,
+          "y": 416.142578125,
+          "width": 17,
+          "height": 15
+        },
+        {
+          "id": "1532:9898",
+          "text": "Outside Rear View Mirrors (ORVM)",
+          "x": 115.99609375,
+          "y": 284,
+          "width": 98.14447021484375,
+          "height": 28
+        },
+        {
+          "id": "1532:9899",
+          "text": "Auto-Fold",
+          "x": 155.140625,
+          "y": 314.5380859375,
+          "width": 59,
+          "height": 15
+        },
+        {
+          "id": "1532:9901",
+          "text": "Electrically Foldable Mirrors",
+          "x": 247.982421875,
+          "y": 284,
+          "width": 98.14447021484375,
+          "height": 28
+        },
+        {
+          "id": "1532:9902",
+          "text": "Yes",
+          "x": 247.982421875,
+          "y": 314.5380859375,
+          "width": 22,
+          "height": 15
+        },
+        {
+          "id": "1532:9905",
+          "text": "Wheels",
+          "x": 401.96875,
+          "y": 305.998046875,
+          "width": 34,
+          "height": 14
+        },
+        {
+          "id": "1532:9906",
+          "text": "Alloy",
+          "x": 401.96875,
+          "y": 322.5361328125,
+          "width": 30,
+          "height": 15
+        },
+        {
+          "id": "1532:9908",
+          "text": "Remote Trunk Release",
+          "x": 461.193359375,
+          "y": 340.6865234375,
+          "width": 46.53401565551758,
+          "height": 42
+        },
+        {
+          "id": "1532:9909",
+          "text": "No",
+          "x": 461.193359375,
+          "y": 385.224609375,
+          "width": 46.53401565551758,
+          "height": 15
+        },
+        {
+          "id": "1532:9912",
+          "text": "Automatic headlamps",
+          "x": 156.60546875,
+          "y": 490.4404296875,
+          "width": 99,
+          "height": 14
+        },
+        {
+          "id": "1532:9913",
+          "text": "No",
+          "x": 156.60546875,
+          "y": 506.978515625,
+          "width": 17,
+          "height": 15
+        },
+        {
+          "id": "1532:9918",
+          "text": "Sunroof/moonroof",
+          "x": 318.205078125,
+          "y": 490.4404296875,
+          "width": 83,
+          "height": 14
+        },
+        {
+          "id": "1532:9919",
+          "text": "Electric",
+          "x": 318.205078125,
+          "y": 506.978515625,
+          "width": 45,
+          "height": 15
+        },
+        {
+          "id": "1532:9921",
+          "text": "Rear wiper",
+          "x": 455.158203125,
+          "y": 490.4404296875,
+          "width": 49,
+          "height": 14
+        },
+        {
+          "id": "1532:9922",
+          "text": "Yes",
+          "x": 455.158203125,
+          "y": 506.978515625,
+          "width": 22,
+          "height": 15
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "id": "dimensions",
+      "node_id": "1532:9923",
+      "title": "Dimensions & capacity",
+      "rows": [
+        [
+          "Boot space",
+          "328 L"
+        ],
+        [
+          "Seating capacity",
+          "05"
+        ],
+        [
+          "Seating rows",
+          "02"
+        ],
+        [
+          "Body type",
+          "Hatchback"
+        ],
+        [
+          "Ground clearance",
+          "109.25 mm"
+        ],
+        [
+          "Wheelbase",
+          "2340 mm"
+        ],
+        [
+          "Width",
+          "3840 mm"
+        ]
+      ],
+      "visible_source_text": [
+        {
+          "id": "1626:30839",
+          "text": "Vehicle",
+          "x": 51.23095703125,
+          "y": 798.50048828125,
+          "width": 26,
+          "height": 9
+        },
+        {
+          "id": "1626:30840",
+          "text": "Information",
+          "x": 51.23095703125,
+          "y": 807.50048828125,
+          "width": 40,
+          "height": 9
+        },
+        {
+          "id": "1626:30841",
+          "text": "Bureau",
+          "x": 51.23095703125,
+          "y": 816.50048828125,
+          "width": 25,
+          "height": 9
+        },
+        {
+          "id": "1542:28733",
+          "text": "15/17",
+          "x": 549,
+          "y": 803.50048828125,
+          "width": 26,
+          "height": 17
+        },
+        {
+          "id": "1532:9934",
+          "text": "Dimensions & capacity",
+          "x": 66,
+          "y": 55,
+          "width": 167,
+          "height": 18
+        },
+        {
+          "id": "1532:9996",
+          "text": "Boot space",
+          "x": 442.32421875,
+          "y": 347.8125,
+          "width": 49,
+          "height": 14
+        },
+        {
+          "id": "1532:9997",
+          "text": "328 L",
+          "x": 442.32421875,
+          "y": 363.9453125,
+          "width": 32,
+          "height": 14
+        },
+        {
+          "id": "1532:10001",
+          "text": "Seating capacity",
+          "x": 404.41015625,
+          "y": 293.03125,
+          "width": 71,
+          "height": 14
+        },
+        {
+          "id": "1532:10002",
+          "text": "05",
+          "x": 404.41015625,
+          "y": 309.84716796875,
+          "width": 16,
+          "height": 14
+        },
+        {
+          "id": "1532:10008",
+          "text": "Seating rows",
+          "x": 255.7734375,
+          "y": 305.21875,
+          "width": 56,
+          "height": 14
+        },
+        {
+          "id": "1532:10009",
+          "text": "02",
+          "x": 255.7734375,
+          "y": 322.03466796875,
+          "width": 15,
+          "height": 14
+        },
+        {
+          "id": "1532:10011",
+          "text": "Body type",
+          "x": 94.2578125,
+          "y": 285,
+          "width": 44,
+          "height": 14
+        },
+        {
+          "id": "1532:10012",
+          "text": "Hatchback",
+          "x": 94.2578125,
+          "y": 301.81591796875,
+          "width": 61,
+          "height": 14
+        },
+        {
+          "id": "1532:10014",
+          "text": "Ground clearance",
+          "x": 235.92578125,
+          "y": 520.3125,
+          "width": 104.13896942138672,
+          "height": 14
+        },
+        {
+          "id": "1532:10015",
+          "text": "109.25 mm",
+          "x": 235.92578125,
+          "y": 537.12841796875,
+          "width": 104.13896942138672,
+          "height": 14
+        },
+        {
+          "id": "1532:10025",
+          "text": "Wheelbase",
+          "x": 109.26953125,
+          "y": 520.3125,
+          "width": 48,
+          "height": 14
+        },
+        {
+          "id": "1532:10026",
+          "text": "2340 mm",
+          "x": 109.26953125,
+          "y": 537.12841796875,
+          "width": 54,
+          "height": 14
+        },
+        {
+          "id": "1532:10028",
+          "text": "Width",
+          "x": 447.953125,
+          "y": 509.0625,
+          "width": 26,
+          "height": 14
+        },
+        {
+          "id": "1532:10029",
+          "text": "3840 mm",
+          "x": 447.953125,
+          "y": 525.87841796875,
+          "width": 54,
+          "height": 14
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "id": "comfort",
+      "node_id": "1532:10032",
+      "title": "Comfort & convenience",
+      "sections": [
+        {
+          "title": "Comfort & convenience",
+          "headers": [
+            "Parameters",
+            "Metric"
+          ],
+          "rows": [
+            [
+              "Seat upholstery",
+              "1800"
+            ],
+            [
+              "Auto climate control",
+              "Yes"
+            ],
+            [
+              "Wireless charging pad",
+              "Yes"
+            ],
+            [
+              "Steering wheel material",
+              "Alloy & Synthetic Leather"
+            ],
+            [
+              "Smart Card/Smart Key",
+              "Yes"
+            ],
+            [
+              "Top model",
+              "Yes"
+            ]
+          ]
+        }
+      ],
+      "features": [
+        [
+          "Rear AC",
+          "No"
+        ],
+        [
+          "Parking sensors",
+          "Yes"
+        ],
+        [
+          "Power windows",
+          "Front & rear"
+        ],
+        [
+          "Steering adjustment",
+          "Tilt & telescope"
+        ],
+        [
+          "Driver seat adjustment",
+          "Manual"
+        ],
+        [
+          "Cruise control",
+          "No"
+        ],
+        [
+          "Air conditioner",
+          "Yes"
+        ],
+        [
+          "Push button start",
+          "Yes"
+        ]
+      ],
+      "visible_source_text": [
+        {
+          "id": "1626:30907",
+          "text": "Vehicle",
+          "x": 51.23095703125,
+          "y": 798.50048828125,
+          "width": 26,
+          "height": 9
+        },
+        {
+          "id": "1626:30908",
+          "text": "Information",
+          "x": 51.23095703125,
+          "y": 807.50048828125,
+          "width": 40,
+          "height": 9
+        },
+        {
+          "id": "1626:30909",
+          "text": "Bureau",
+          "x": 51.23095703125,
+          "y": 816.50048828125,
+          "width": 25,
+          "height": 9
+        },
+        {
+          "id": "1542:28742",
+          "text": "16/17",
+          "x": 549,
+          "y": 803.50048828125,
+          "width": 26,
+          "height": 17
+        },
+        {
+          "id": "1532:10044",
+          "text": "Comfort & convenience",
+          "x": 66,
+          "y": 55,
+          "width": 170,
+          "height": 18
+        },
+        {
+          "id": "1532:10047",
+          "text": "Parameters",
+          "x": 44,
+          "y": 96,
+          "width": 60,
+          "height": 17
+        },
+        {
+          "id": "1532:10049",
+          "text": "Metric",
+          "x": 447,
+          "y": 96,
+          "width": 34,
+          "height": 17
+        },
+        {
+          "id": "1532:10051",
+          "text": "Seat upholstery",
+          "x": 44,
+          "y": 129,
+          "width": 80,
+          "height": 17
+        },
+        {
+          "id": "1532:10053",
+          "text": "1800",
+          "x": 447,
+          "y": 129,
+          "width": 26,
+          "height": 17
+        },
+        {
+          "id": "1532:10055",
+          "text": "Auto climate control",
+          "x": 44,
+          "y": 162,
+          "width": 102,
+          "height": 17
+        },
+        {
+          "id": "1532:10057",
+          "text": "Yes",
+          "x": 447,
+          "y": 162,
+          "width": 104,
+          "height": 17
+        },
+        {
+          "id": "1532:10059",
+          "text": "Wireless charging pad",
+          "x": 44,
+          "y": 195,
+          "width": 112,
+          "height": 17
+        },
+        {
+          "id": "1532:10061",
+          "text": "Yes",
+          "x": 447,
+          "y": 195,
+          "width": 104,
+          "height": 17
+        },
+        {
+          "id": "1532:10063",
+          "text": "Steering wheel material",
+          "x": 44,
+          "y": 236.5,
+          "width": 119,
+          "height": 17
+        },
+        {
+          "id": "1532:10065",
+          "text": "Alloy & Synthetic Leather",
+          "x": 447,
+          "y": 228,
+          "width": 104,
+          "height": 34
+        },
+        {
+          "id": "1532:10067",
+          "text": "Smart Card/Smart Key",
+          "x": 44,
+          "y": 278,
+          "width": 114,
+          "height": 17
+        },
+        {
+          "id": "1532:10069",
+          "text": "Yes",
+          "x": 447,
+          "y": 278,
+          "width": 104,
+          "height": 17
+        },
+        {
+          "id": "1532:10071",
+          "text": "Top model",
+          "x": 44,
+          "y": 311,
+          "width": 52,
+          "height": 17
+        },
+        {
+          "id": "1532:10073",
+          "text": "Yes",
+          "x": 447,
+          "y": 311,
+          "width": 104,
+          "height": 17
+        },
+        {
+          "id": "1603:253",
+          "text": "Rear AC",
+          "x": 48,
+          "y": 368,
+          "width": 137,
+          "height": 17
+        },
+        {
+          "id": "1603:254",
+          "text": "No",
+          "x": 48,
+          "y": 385,
+          "width": 20,
+          "height": 18
+        },
+        {
+          "id": "1603:260",
+          "text": "Parking sensors",
+          "x": 229,
+          "y": 368,
+          "width": 137,
+          "height": 17
+        },
+        {
+          "id": "1603:261",
+          "text": "Yes",
+          "x": 229,
+          "y": 385,
+          "width": 25,
+          "height": 18
+        },
+        {
+          "id": "1603:267",
+          "text": "Power windows",
+          "x": 410,
+          "y": 368,
+          "width": 137,
+          "height": 17
+        },
+        {
+          "id": "1603:268",
+          "text": "Front & rear",
+          "x": 410,
+          "y": 385,
+          "width": 83,
+          "height": 18
+        },
+        {
+          "id": "1603:275",
+          "text": "Steering adjustment",
+          "x": 48,
+          "y": 484,
+          "width": 227.5,
+          "height": 17
+        },
+        {
+          "id": "1603:276",
+          "text": "Tilt & telescope",
+          "x": 48,
+          "y": 501,
+          "width": 109,
+          "height": 18
+        },
+        {
+          "id": "1603:281",
+          "text": "Driver seat adjustment",
+          "x": 319.5,
+          "y": 484,
+          "width": 227.5,
+          "height": 17
+        },
+        {
+          "id": "1603:282",
+          "text": "Manual",
+          "x": 319.5,
+          "y": 501,
+          "width": 52,
+          "height": 18
+        },
+        {
+          "id": "1603:290",
+          "text": "Cruise control",
+          "x": 48,
+          "y": 600,
+          "width": 137,
+          "height": 17
+        },
+        {
+          "id": "1603:291",
+          "text": "No",
+          "x": 48,
+          "y": 617,
+          "width": 20,
+          "height": 18
+        },
+        {
+          "id": "1603:297",
+          "text": "Air conditioner",
+          "x": 229,
+          "y": 600,
+          "width": 137,
+          "height": 17
+        },
+        {
+          "id": "1603:298",
+          "text": "Yes",
+          "x": 229,
+          "y": 617,
+          "width": 25,
+          "height": 18
+        },
+        {
+          "id": "1603:306",
+          "text": "Push button start",
+          "x": 410,
+          "y": 600,
+          "width": 137,
+          "height": 17
+        },
+        {
+          "id": "1603:307",
+          "text": "Yes",
+          "x": 410,
+          "y": 617,
+          "width": 25,
+          "height": 18
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "id": "disclaimer",
+      "node_id": "1826:510",
+      "title": "Thank you for\nchoosing VIB.",
+      "paragraphs": [
+        "Thank you for prioritizing your vehicle's safety and maintenance. If you have questions about the report or need help, please contact VIB support."
+      ],
+      "support": {
+        "label": "QUESTIONS ABOUT YOUR REPORT?",
+        "title": "Contact VIB support",
+        "email": "vib.support@cars24.com",
+        "phone": "02614-100244"
+      },
+      "social": {
+        "label": "KEEP IN TOUCH",
+        "networks": [
+          "facebook",
+          "x",
+          "instagram",
+          "youtube",
+          "linkedin"
+        ]
+      },
+      "disclaimer": "Disclaimer: VIB reports are based on vehicle information available to as on the report date. Information may be incomplete, and some events may not be reflected. The report is not a guarantee of the vehicle’s condition or of the report’s accuracy or completeness. Please review it carefully before making any purchase decision. VIB shall not be liable for any loss or damage, whether direct, indirect, incidental or consequential, arising from the use of, or reliance on, this report. For further details, please refer to our T&Cs.",
+      "image_node": "1826:717",
+      "image_hash": "380d38fc08d9501a2336854df3c6f6e437d45e31",
+      "visible_source_text": [
+        {
+          "id": "1826:512",
+          "text": "Thank you for\nchoosing VIB.",
+          "x": 115,
+          "y": 225,
+          "width": 365,
+          "height": 76
+        },
+        {
+          "id": "1826:513",
+          "text": "Thank you for prioritizing your vehicle's safety and maintenance. If you have questions about the report or need help, please contact VIB support.",
+          "x": 72,
+          "y": 317,
+          "width": 451,
+          "height": 36
+        },
+        {
+          "id": "1826:571",
+          "text": "Disclaimer: VIB reports are based on vehicle information available to as on the report date. Information may be incomplete, and some events may not be reflected. The report is not a guarantee of the vehicle’s condition or of the report’s accuracy or completeness. Please review it carefully before making any purchase decision. VIB shall not be liable for any loss or damage, whether direct, indirect, incidental or consequential, arising from the use of, or reliance on, this report. For further details, please refer to our T&Cs.",
+          "x": 20,
+          "y": 766,
+          "width": 555,
+          "height": 56
+        },
+        {
+          "id": "1826:574",
+          "text": "QUESTIONS ABOUT YOUR REPORT?",
+          "x": 20,
+          "y": 648,
+          "width": 171,
+          "height": 14
+        },
+        {
+          "id": "1826:575",
+          "text": "Contact VIB support",
+          "x": 20,
+          "y": 666,
+          "width": 171,
+          "height": 18
+        },
+        {
+          "id": "1826:579",
+          "text": "vib.support@cars24.com",
+          "x": 44,
+          "y": 698,
+          "width": 147,
+          "height": 18
+        },
+        {
+          "id": "1826:582",
+          "text": "02614-100244",
+          "x": 44,
+          "y": 724,
+          "width": 77,
+          "height": 18
+        },
+        {
+          "id": "1826:584",
+          "text": "KEEP IN TOUCH",
+          "x": 367,
+          "y": 648,
+          "width": 208,
+          "height": 14
+        }
+      ]
+    }
+  ]
+}

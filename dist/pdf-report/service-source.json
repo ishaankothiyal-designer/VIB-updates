@@ -1,0 +1,115 @@
+{
+  "source": {
+    "file_key": "ODVqeHOKoErQkpeb3fmSQN",
+    "page_id": "1532:4273",
+    "extraction": "Read-only official Figma inspection, 03 December 2026. All dates, figures and inconsistencies are retained from the source. Chart coordinates are source geometry, not invented readings."
+  },
+  "pages": [
+    {
+      "number": 8,
+      "node_id": "1532:9165",
+      "id": "service-summary",
+      "title": "Past service records",
+      "metrics": [
+        ["Last recorded odometer reading", "8,632 km"],
+        ["Total loss reported", "No"],
+        ["Accidental history", "Yes"]
+      ],
+      "section_title": "Service & maintenance summary",
+      "banner_title": "This vehicle is serviced regularly",
+      "banner_description": "The car has been serviced 10 times in 5 years, with no gap exceeding 9 months.",
+      "table_headers": ["Vehicle details", "Value", "Remark"],
+      "rows": [
+        ["Total services at authorized service centre", "13", "positive"],
+        ["Last service at authorized service centre", "31 Oct, 2027", "positive"],
+        ["Structural damage", "No", "positive"],
+        ["Airbag deployment", "No", "positive"],
+        ["Flooded car", "No", "positive"],
+        ["Odometer tampering", "No", "positive"],
+        ["Gear/Transmission repair", "Yes", "neutral"],
+        ["Engine work", "No", "positive"]
+      ],
+      "legend": [
+        "Positive Condition (Good/No Issues)",
+        "Neutral Condition (Minor Concern)",
+        "Negative Condition (Potential Issue)"
+      ],
+      "not_visible_in_source_screenshot": {
+        "hidden_placeholder_titles": ["Section title line 2", "Section title line 2"],
+        "covered_copy": [
+          "This car is serviced 13 times in 4 years, with a maximum gap of 12 months. Regular servicing helps keep the car in optimal running condition.",
+          "Inspection summary",
+          "Get a complete verification of your vehicle before delivery. We check condition, compliance, and manufacturing quality to ensure everything matches dealer claims."
+        ],
+        "hidden_remark": "Perfect"
+      }
+    },
+    {
+      "number": 9,
+      "node_id": "1532:9270",
+      "id": "odometer",
+      "title": "Odometer reading",
+      "description": "Odometer tampering is identified if the next service record has a lower odometer reading than the previous one.",
+      "chart": {
+        "source_group_id": "1532:9285",
+        "view_box": [0, 0, 523, 242.3525390625],
+        "axis_y_title": "READINGS",
+        "axis_y_unit": "(000’ kms)",
+        "axis_y_labels": ["10", "09", "08", "07", "06", "05", "04", "03", "02", "01"],
+        "axis_x_title": "SERVICES OVER YEAR",
+        "axis_x_labels": ["2022", "2023", "2024", "2025"],
+        "grid": {"x": 46.828125, "y": 7.5869140625, "width": 475.6709899902344, "row_gap": 17.448856353759766, "row_count": 10},
+        "source_line_segments": [
+          {"type": "reading", "start": [52.8984375, 168.234375], "points": [[52.8984375, 168.234375], [108.27959422969339, 139.97036813732028], [168.212626854978, 124.41812614357525], [223.5937835846714, 104.31400844434388], [279.35426330566406, 77.00275421142578]]},
+          {"type": "unchanged", "points": [[280.11328125, 76.623046875], [335.1151123046875, 76.623046875]]},
+          {"type": "decreased", "points": [[335.87109375, 76.623046875], [398.08006286621094, 81.17492246627808]]},
+          {"type": "reading", "points": [[398.08203125, 78.52008247375488], [458.3943862915039, 47.794921875]]}
+        ],
+        "markers": [
+          {"label": "S1", "center": [52.13809943199158, 169.185040473938], "label_position": [47.966796875, 151.728515625]},
+          {"label": "S2", "center": [109.03849005699158, 139.583477973938], "label_position": [104.10546875, 122.900390625]},
+          {"label": "S3", "center": [169.72989630699158, 122.135235786438], "label_position": [164.7986297607422, 103.93476104736328]},
+          {"label": "S4", "center": [222.83536505699158, 104.840313911438], "label_position": [217.904296875, 86.486328125]},
+          {"label": "S5", "center": [280.1128308773041, 77.375470161438], "label_position": [275.560546875, 58.416015625]},
+          {"label": "S6", "center": [337.0111463069916, 76.616681098938], "label_position": [333.21875, 58.416015625]},
+          {"label": "S7", "center": [398.0834119319916, 80.409649848938], "label_position": [393.150390625, 62.9677734375]},
+          {"label": "S8", "center": [457.2572400569916, 47.029767036438], "label_position": [452.326171875, 31.1044921875]}
+        ],
+        "legend": ["Odometer reading", "Unchanged reading", "Decreased reading "],
+        "no_numeric_reading_labels": true,
+        "notes": "Line and marker positions read from vector paths and absolute bounding boxes. Figma source includes a reflected Y transform on the ascending polyline; coordinates above include that transform. No odometer values inferred from positions."
+      }
+    },
+    {
+      "number": 10,
+      "node_id": "1655:9379",
+      "id": "accidents",
+      "title": "Accident history",
+      "description": "Accident history is recorded when a vehicle has been involved in collisions or incidents causing damage, which may affect its safety and value.",
+      "table_headers": ["Accident Date", "Impact details", "Claim amount"],
+      "rows": [
+        ["8 Jan, 2023", "Left fender dent repair, paint refinishing and front bumper replacement", "5,000"],
+        ["20 Mar, 2023", "Rear bumper scratch repair, repainting and tail light replacement", "10,000"],
+        ["23 Jun, 2023", "Right door dent removal, panel alignment and paint touch-up", "-"],
+        ["12 Sept, 2023", "Bonnet dent repair, front grille replacement and headlight alignment", "-"]
+      ]
+    },
+    {
+      "number": 11,
+      "node_id": "1532:9361",
+      "id": "service-history",
+      "title": "Service history",
+      "table_headers": ["Service Visit No.", "Service Date", "Odometer Reading (Kms)", "Part Details"],
+      "rows": [
+        ["S8", "20 Jul, 2024", "1,75,000", "Spark Plug,  Air Filter,  Brake Oil,  Grease Caliper Assy, Coolant,  Boot Shift Lever (Black),  Plug Oil Drain Work, Gear Knob,  Brake Fluid GC1500AA (500 ML Pack)"],
+        ["S7", "21 Apr, 2024", "1,50,000", "DCT - ECM Flashing"],
+        ["S6", "19 Mar, 2024", "1,00,000", "Engine oil replaced, Air filters replaced, Wheel Balancing & Alignment"],
+        ["S5", "21 Jan, 2024", "50,000", "Engine oil replaced, Air filters replaced, Wheel Balancing & Alignment"],
+        ["S4", "20 Nov, 2023", "30,000", "Engine oil replaced, Air filters replaced, Wheel Balancing & Alignment"],
+        ["S3", "15 Jun, 2023", "20,000", "Bulbs change"],
+        ["S2", "9 Mar, 2023", "10,000", "Engine oil replaced, Air filters replaced, Wheel Balancing & Alignment"],
+        ["S1", "8 Jan, 2023", "5,000", "Spark Plug,  Air Filter,  Brake Oil,  Grease Caliper Assy, Coolant,  Boot Shift Lever (Black),  Plug Oil Drain Work, Gear Knob,  Brake Fluid GC1500AA (500 ML Pack)"]
+      ]
+    }
+  ]
+}

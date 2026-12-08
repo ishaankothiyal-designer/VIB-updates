@@ -1,0 +1,49 @@
+/* Theme layer only. Layout, sections, content and scroll choreography come
+   directly from the shared VHR_Landing.html, not the earlier VIB websites. */
+@font-face{font-family:'IBM Plex Sans';src:url('assets/fonts/plex-regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'IBM Plex Sans';src:url('assets/fonts/plex-semibold.ttf') format('truetype');font-weight:600 700;font-display:swap}
+@font-face{font-family:'Libre Baskerville';src:url('assets/fonts/libre-regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'IBM Plex Serif';src:url('assets/fonts/plex-serif.woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Barlow Semi Condensed';src:url('assets/fonts/barlow.woff2');font-weight:600;font-display:swap}
+:root{--r-lg:16px;--r-md:14px;--shadow:0 1px 2px color-mix(in srgb,var(--vib-heading) 5%,transparent),0 12px 40px -12px color-mix(in srgb,var(--vib-heading) 15%,transparent)}
+html{scroll-padding-top:84px}body{font-family:'IBM Plex Sans',Arial,sans-serif;color:var(--vib-text);background:var(--vib-bg)}
+.wrap{width:min(1260px,100% - 64px)}
+h1{font-family:'Libre Baskerville',Georgia,serif;font-weight:400;color:var(--vib-heading);font-size:clamp(38px,4.65vw,66px);line-height:1.12;letter-spacing:-.02em}
+h1 em{background:none;color:var(--vib-heading);box-decoration-break:clone;-webkit-box-decoration-break:clone;box-shadow:inset 0 -.32em var(--vib-accent)}
+h2,h2.h,.stage-title h2,.final h2{font-family:'IBM Plex Serif',Georgia,serif;font-weight:600;line-height:1.15;letter-spacing:-.02em}
+h2.h,.stage-title h2{color:var(--vib-heading)}
+.lede,.sub,.step p,.faq p{line-height:1.6}
+section{padding-block:64px}
+.nav{background:var(--vib-surface)}.nav.scrolled{background:color-mix(in srgb,var(--vib-surface) 96%,transparent)}
+.logo{color:var(--vib-heading)}.logo-mark{background:var(--vib-brand-band)}.logo-mark svg path:first-child{fill:var(--vib-on-brand)}
+.logo-mark svg path:last-child{stroke:var(--vib-brand-band)}
+.btn{border-radius:14px}.btn-primary{color:var(--vib-on-action);background:var(--vib-action);box-shadow:none}.btn-primary:hover{background:var(--vib-action-hover)}
+.btn-ghost{color:var(--vib-text);background:var(--vib-surface);border-color:var(--vib-border-control)}
+.plate-form{border-radius:14px;background:var(--vib-surface);border-color:var(--vib-border)}.plate{border-radius:10px;border-color:var(--vib-border-control);background:var(--vib-surface)}
+.plate input{font-family:'Barlow Semi Condensed','IBM Plex Sans',sans-serif;font-weight:600;font-size:26px;background:var(--vib-surface);color:var(--vib-text)}
+.plate input::placeholder{color:var(--vib-text-secondary)}.plate-ind,.mini-plate i{background:var(--vib-brand-band);color:var(--vib-on-brand)}
+.plate:focus-within{outline:3px solid var(--vib-focus);outline-offset:4px}
+:focus-visible{outline:3px solid var(--vib-focus);outline-offset:4px}.plate input:focus-visible{outline:0}
+::selection{background:var(--vib-selection);color:var(--vib-on-selection)}
+.cmp-report,.stats,.final{background:var(--vib-brand-band);color:var(--vib-on-brand)}
+.cmp-report .t,.final h2{color:var(--vib-on-brand)}.stat b{background:none;color:var(--vib-accent)}
+.stat>span,.final p,.final .form-note{color:var(--vib-on-brand)}
+.final .btn-primary{background:var(--vib-accent);color:var(--vib-on-accent)}.final .btn-primary:hover{background:var(--vib-on-brand)}
+.hud,.toast{background:var(--vib-brand-band);color:var(--vib-on-brand)}.hud-bar i{background:var(--vib-accent)}
+.c-service .big{color:var(--vib-heading)}.plan .ribbon{background:var(--vib-accent);color:var(--vib-on-accent)}
+.plan{padding:24px;border:1px solid var(--vib-border)}.plan.best{border:2px solid var(--vib-border-control)}
+.sheet{border-radius:16px 16px 0 0;background:var(--vib-surface)}.opt:has(input:checked){background:var(--vib-surface-subtle)}
+.express-badge{background:var(--vib-success-bg);border-color:var(--vib-success);color:var(--vib-success)}
+.express-label-shine{background:none;animation:none}.bolt-big{background:var(--vib-success-bg)}
+.chip{color:var(--vib-text);background:var(--vib-surface-subtle)}
+.flag.r{background:var(--vib-attention-bg);color:var(--vib-attention)}.flag.g{background:var(--vib-success-bg);color:var(--vib-success)}
+.stats,.final{border-radius:16px}
+@media(max-width:820px){.wrap{width:calc(100% - 32px)}h1{font-size:clamp(36px,5.2vw,44px)}.nav .btn{margin-left:auto}.logo small{font-size:12px}}
+@media(max-width:420px){.logo small{display:none}.nav-in{gap:12px}.nav .btn{padding-inline:14px}.hero{padding-top:88px}h1{font-size:36px}.lede{font-size:16px}}
+/* User direction: keep this entire iteration light, including feature bands. */
+.cmp-report,.stats,.final{background:var(--vib-surface-subtle);color:var(--vib-text)}
+.cmp-report h3,.cmp-report .t,.final h2{color:var(--vib-heading)}
+.cmp-report .bub{background:var(--vib-surface);border-color:var(--vib-border)}
+.stat b{color:var(--vib-heading)}.stat>span,.final p,.final .form-note{color:var(--vib-text-secondary)}
+.final .btn-primary{background:var(--vib-action);color:var(--vib-on-action)}.final .btn-primary:hover{background:var(--vib-action-hover)}
+.hud{background:var(--vib-surface);color:var(--vib-text);border:1px solid var(--vib-border)}.hud-bar{background:var(--vib-border)}.hud-bar i{background:var(--vib-action)}

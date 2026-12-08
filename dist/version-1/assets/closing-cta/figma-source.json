@@ -1,0 +1,10 @@
+{
+  "fileKey": "ODVqeHOKoErQkpeb3fmSQN",
+  "sectionNode": "2312:41948",
+  "artwork": {
+    "cars.png": "2312:41954",
+    "seal.png": "2312:42044",
+    "rings.svg": "2312:41953"
+  },
+  "implementation": "Existing shared registration form and static exact Figma artwork. Mobile layout stacks copy above artwork."
+}

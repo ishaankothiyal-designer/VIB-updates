@@ -1,0 +1,16 @@
+{
+  "selected_on": "2026-12-08",
+  "website": {
+    "repository": "https://github.com/pankajrana25/VIB-updated",
+    "commit": "61cf948edec25853c8b27d09dc8ee93a9c795daa",
+    "source": "dist/",
+    "destination": "dist/"
+  },
+  "pdf_report": {
+    "repository": "https://github.com/pankajrana25/VIB-PDF-Report",
+    "commit": "a0831cae30e09b252dc239d755a5ba0a35ea9c44",
+    "source": "v3/",
+    "destination": "dist/pdf-report/"
+  },
+  "preservation": "Canonical source bytes copied without content edits. Earlier shared versions remain in Git history and the local dated backup."
+}

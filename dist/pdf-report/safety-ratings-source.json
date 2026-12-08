@@ -1,0 +1,27 @@
+{
+  "checked_on": "2026-12-07",
+  "report_vehicle": "2024 Hyundai Creta · SX (O) · India",
+  "exact_variant_rating_status": "Not verified",
+  "assessment": {
+    "programme": "Global NCAP",
+    "publication_year": 2022,
+    "tested_model": "Hyundai Creta · 2 airbags · India",
+    "adult": {"stars": 3, "maximum_stars": 5, "score": "8.00", "maximum_score": "17.00"},
+    "child": {"stars": 3, "maximum_stars": 5, "score": "28.29", "maximum_score": "49.00"},
+    "frontal_test_speed_kmh": 64,
+    "bodyshell_integrity": "Unstable",
+    "factsheet": "https://www.globalncap.org/s/SCfI2022-HyundaiCreta-factsheet.pdf",
+    "announcement": "https://www.globalncap.org/news/four-stars-for-toyota-urban-cruiser-and-three-for-hyundai-creta-and-i20"
+  },
+  "recall": {
+    "status": "Not checked",
+    "vin_specific_result_available": false,
+    "manufacturer_check": "https://org3.hyundai.com/in/en/connect-to-service/important-customer-notification"
+  },
+  "notes": [
+    "The verified 2022 result concerns an earlier two-airbag Creta; it is not assigned to the 2024 SX (O) in this report.",
+    "Do not substitute Euro NCAP example scores or ASEAN-market results for this Indian-market vehicle.",
+    "No VIN was submitted to a recall service. Not checked does not mean no recalls.",
+    "Scores remain in the programme's original point units; no percentages or overall star rating are inferred."
+  ]
+}

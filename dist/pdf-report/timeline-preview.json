@@ -1,0 +1,15 @@
+{
+  "odometer_finding": {
+    "date": "15 Jan 2026",
+    "illustrative": true,
+    "provenance": "User requested a date for the existing odometer finding and placement before the 2039 fitness expiry. This is a sample display date for the report preview, not a confirmed finding date or a date inferred from the independent service-table records."
+  },
+  "online_listing": {
+    "title": "Listed for sale online",
+    "platform": "CARS24",
+    "date": "20 Feb 2026",
+    "asking_price": null,
+    "illustrative": true,
+    "provenance": "User requested an online sale-listing card and subsequently a date before the 2039 fitness expiry. No listing record exists in the report; CARS24 and the date are explicitly illustrative preview data. No price, seller, listing URL or sale completion is claimed."
+  }
+}

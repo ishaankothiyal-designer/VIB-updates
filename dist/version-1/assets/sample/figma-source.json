@@ -1,0 +1,31 @@
+{
+  "fileKey": "2aMNM9Kk3FNn0TgxMe8tXq",
+  "frameNodeId": "1830:15848",
+  "exportedOn": "2026-12-02",
+  "pages": [
+    {
+      "file": "report-front.png",
+      "nodeId": "1830:11181",
+      "imageHash": "9f5190af0368bba56947db157e23c45618b91767",
+      "angle": 0
+    },
+    {
+      "file": "report-page-2.png",
+      "nodeId": "1830:15846",
+      "imageHash": "2f6c3b6a44ebfcfde48fd3b2610155001e9238b2",
+      "angle": -16
+    },
+    {
+      "file": "report-page-3.png",
+      "nodeId": "1830:15843",
+      "imageHash": "7fa4b3758a5fe95adff0c455a24a18553e62ecdf",
+      "angle": -32
+    },
+    {
+      "file": "report-page-4.png",
+      "nodeId": "1830:15840",
+      "imageHash": "ee19fdb256748ab375ac02df3526c3eace1cb18e",
+      "angle": -42
+    }
+  ]
+}

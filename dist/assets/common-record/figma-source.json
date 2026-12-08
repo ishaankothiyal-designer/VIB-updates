@@ -1,0 +1,20 @@
+{
+  "fileKey": "ODVqeHOKoErQkpeb3fmSQN",
+  "sectionNode": "2305:41843",
+  "paperNode": "2305:41885",
+  "carNode": "2309:41943",
+  "noteNode": "2305:41933",
+  "scope": "Paper visuals only; common-record.js unchanged",
+  "assets": {
+    "figma-swift.png": {
+      "node": "2309:41943",
+      "designSize": [
+        282,
+        170
+      ],
+      "imageTransform": "horizontal reflection, centered crop"
+    }
+  },
+  "motionSha256": "0fc29466ba9b17075c30345b9ddaee3340b25ea675658c60991aad568fbd177e",
+  "note_implementation": "Live HTML text using italic Georgia, retaining the existing .hand-note scroll reveal. Supersedes the exported note image at user request."
+}

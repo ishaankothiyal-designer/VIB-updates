@@ -1,0 +1,305 @@
+/* Mobile-only stacked vehicle story with native horizontal finding cards. */
+@media(max-width:820px){
+ .stage-wrap{height:calc(100svh + 280px)}
+ #stage{--story-type:28px;--story-sub:14px;--car-top:160px;--car-height:22svh;--cards-top:calc(var(--car-top) + var(--car-height) + 12px)}
+ #stage .car-intro{top:92px;width:calc(100% - 32px);max-width:560px}
+ #stage .car-intro h2,#stage #hudTxt{font-size:var(--story-type);line-height:1.15;font-weight:600;letter-spacing:-.02em}
+ #stage .car-intro h2>span{white-space:normal}
+ #stage .car-intro p{font-size:var(--story-sub);line-height:1.5;margin-top:8px}
+ #stage #stitle{top:92px;left:16px;transform:none;width:calc(100% - 32px);text-align:center}
+ #stage #stitle h2{font-size:var(--story-type);line-height:1.1}
+ #stage #detail-scroll-cue,#stage #chapters{display:none}
+ #stage .mobile-car-space{position:absolute;pointer-events:none;left:16px;right:16px;top:var(--car-top);height:var(--car-height)}
+ #stage #hud{top:104px;bottom:auto;left:16px;width:calc(100% - 32px);transform:none;padding:0;background:none;text-align:center}
+ #stage #hudTxt{display:block;max-width:350px;margin:0 auto;text-wrap:balance}
+ #stage #hud .scan-result{margin-top:12px}
+ #stage #deck{inset:var(--cards-top) 0 16px;display:flex;gap:12px;align-items:stretch;overflow-x:auto;overflow-y:hidden;padding:0 20px 2px;scroll-padding-inline:20px;scroll-snap-type:x mandatory;scrollbar-width:none;perspective:none;pointer-events:auto;opacity:0;visibility:hidden;touch-action:pan-x pan-y}
+ #stage #deck::-webkit-scrollbar{display:none}
+ #stage[data-mobile-cards-visible="true"] #deck{opacity:1;visibility:visible}
+ #stage #deck .card{position:relative!important;inset:auto!important;flex:0 0 calc(100vw - 48px);width:calc(100vw - 48px);height:100%;margin:0;padding:12px 14px;scroll-snap-align:start;scroll-snap-stop:always;visibility:visible!important;opacity:1!important;transform:none!important;translate:none!important;clip-path:none!important;mask-image:none!important;-webkit-mask-image:none!important;pointer-events:auto!important;touch-action:pan-x pan-y;box-shadow:none}
+ #stage #deck .card-body{font-size:13px;line-height:1.3}
+ #stage #deck .lbl,#stage #deck .acc-h b{font-size:16px;line-height:20px}
+ #stage #deck .record-heading{margin-bottom:6px}
+ #stage #deck .record-summary,#stage #deck .big{font-size:19px;line-height:1.2;margin:4px 0 6px}
+ #stage #deck .record-summary small{font-size:12px;line-height:16px;margin-top:2px}
+ #stage #deck .record-alert{font-size:12px;line-height:16px;padding:7px 9px;min-height:0;margin:6px 0 10px!important}
+ #stage #deck .record-list{margin:0;padding:0}
+ #stage #deck .record-list li{padding:7px 0;gap:8px;min-height:0}
+ #stage #deck .record-list b,#stage #deck .record-list strong{font-size:12px;line-height:16px}
+ #stage #deck .record-list span{font-size:11px;line-height:14px;margin-top:2px}
+ #stage #deck .odometer-scene{width:130px;margin:0 auto 4px}
+ #stage #deck .odometer-digits{font-size:15px}
+ #stage #deck .odometer-drop{font-size:12px;line-height:16px;margin-bottom:4px}
+ #stage #deck .odometer-drop strong{font-size:17px}
+ #stage #deck .odometer-records{font-size:12px;line-height:16px}
+ #stage #deck .odometer-records td{padding:6px 0}
+ #stage #deck .odometer-records td span,#stage #deck .odometer-records th{font-size:10px}
+ #stage #deck .flood-visual{width:155px;margin:0 auto -6px}
+ #stage #deck .flood-warning-icons{height:30px;padding:2px 0;margin:0;gap:14px}
+ #stage #deck .flood-warning-icons>*{width:30px;height:25px;flex-basis:30px;transform:none}
+ #stage #deck .acc-h{gap:8px;margin:0}
+ #stage #deck .acc-h .ic{width:30px;height:30px}
+ #stage #deck .acc-h span{font-size:12px}
+ #stage #deck .acc-map{height:100px;margin:5px 0;overflow:hidden}
+ #stage #deck .acc-car-portrait{transform:scale(.38);transform-origin:top center;margin-bottom:-180px}
+ #stage #deck .acc-f{margin-top:0;padding-top:4px;font-size:12px}
+ #stage #deck .acc-f b{font-size:15px}
+ #stage #deck .c-service svg{height:44px;margin-top:0}
+ #stage #deck .days{font-size:11px;margin-top:0}
+ #stage #deck .challan-print-visual{height:62px;margin:0 auto 4px;transform-origin:center}
+ #stage #deck .legal-visual{width:150px;margin:4px auto}
+ #stage #deck .record-details{margin:0;gap:0}
+ #stage #deck .record-details>div{padding:5px 0;gap:8px}
+ #stage #deck .record-details dt,#stage #deck .record-details dd{font-size:12px;line-height:16px}
+ #stage .fallback-car{top:calc(var(--car-top) + var(--car-height)/2);bottom:auto;width:70%;max-height:var(--car-height);transform:translate(-50%,-50%)}
+ #stage #ready{z-index:8}
+}
+@media(max-width:360px){#stage{--story-type:26px;--story-sub:13px;--car-top:156px;--car-height:21svh}#stage #deck .card{padding:10px 12px}#stage #deck .odometer-scene{width:104px}#stage #deck .record-list li{padding:5px 0}#stage #deck .record-alert{padding:5px 7px;margin:5px 0 8px!important}#stage #deck .legal-visual{width:120px}}
+@media(max-width:820px){#stage #deck .p-chal .record-summary small{display:inline;margin-left:4px}#stage #deck .p-chal .record-list li{padding-block:5px}}
+@media(max-width:360px){
+ #stage #stitle h2{font-size:22px}
+ #stage #deck .record-summary small{display:inline;font-size:11px;margin-left:4px}
+ #stage #deck .flood-visual{width:100px;margin-bottom:0}
+ #stage #deck .flood-warning-icons{height:22px;padding:0}
+ #stage #deck .flood-warning-icons>*{height:20px;width:25px;flex-basis:25px}
+ #stage #deck .challan-print-visual{height:38px}
+ #stage #deck .c-rto .record-summary{font-size:16px}
+ #stage #deck .record-details>div{padding-block:2px}
+ #stage #deck .record-details dt,#stage #deck .record-details dd{font-size:11px;line-height:14px}
+}
+@media(max-width:820px) and (min-height:800px){
+ #stage #deck .card{padding:20px}
+ #stage #deck .lbl,#stage #deck .acc-h b{font-size:18px;line-height:24px}
+ #stage #deck .odometer-scene{width:180px;margin-block:8px}
+ #stage #deck .odometer-digits{font-size:20px}
+ #stage #deck .record-list b,#stage #deck .record-list strong,#stage #deck .odometer-records{font-size:14px;line-height:20px}
+ #stage #deck .record-list span,#stage #deck .odometer-records td span,#stage #deck .odometer-records th{font-size:12px;line-height:18px}
+ #stage #deck .record-list li,#stage #deck .odometer-records td{padding-block:9px}
+ #stage #deck .record-alert{font-size:14px;line-height:20px;padding:10px 12px;margin-block:10px 16px!important}
+ #stage #deck .flood-visual{width:210px}
+ #stage #deck .record-summary,#stage #deck .big{font-size:24px;margin-bottom:10px}
+ #stage #deck .record-summary small{font-size:14px}
+ #stage #deck .acc-map{height:160px;margin-block:12px}
+ #stage #deck .acc-car-portrait{transform:scale(.6)}
+ #stage #deck .legal-visual{width:210px;margin-block:12px}
+ #stage #deck .challan-print-visual{height:100px}
+ #stage #deck .c-service svg{height:70px}
+ #stage #deck .record-details>div{padding-block:9px}
+ #stage #deck .record-details dt,#stage #deck .record-details dd{font-size:14px;line-height:20px}
+}
+@media(max-width:820px){#stage #hud.scan-complete .scan-complete-tick{top:48px}}
+@media(max-width:360px){#stage #deck .p-odo .odometer-scene{width:80px;margin-bottom:0}#stage #deck .p-odo .record-heading{margin-bottom:4px}#stage #deck .p-odo .odometer-drop{margin-bottom:4px!important}#stage #deck .p-odo .odometer-records td{padding-block:4px}#stage #deck .p-odo .record-alert{margin-block:4px 6px!important}}
+@media(max-width:820px){#stage .fallback-car{top:60%}#stage[data-mobile-cards-visible="true"] .fallback-car{top:calc(var(--car-top) + var(--car-height)/2)}}
+@media(max-width:820px){#stage #deck .record-heading{margin-bottom:4px}}
+@media(max-width:360px){#stage #deck .p-odo .record-heading{margin-bottom:2px}#stage #deck .p-odo .record-alert{margin-bottom:4px!important}}
+
+/* Refined mobile proportions: car first, compact swipeable findings below. */
+@media(max-width:820px){
+ #stage{--car-top:175px;--car-height:29svh;--cards-top:calc(var(--car-top) + var(--car-height) + 8px)}
+ #stage .car-intro{top:clamp(148px,28svh,240px)}
+ #stage .car-intro h2{font-size:26px}
+ #stage .car-intro h2 .mobile-condition-line{display:block;white-space:nowrap}
+ #stage #hud{top:clamp(160px,34svh,300px)}
+ #stage #hudTxt{font-size:16px;line-height:1.4;font-weight:400;letter-spacing:normal;max-width:230px}
+ #stage #deck{bottom:36px;padding-right:calc(22vw - 8px)}
+ #stage #deck .card{flex-basis:78vw;width:78vw;max-height:none}
+ #stage #deck .lbl,#stage #deck .acc-h b{font-family:'IBM Plex Sans',sans-serif;font-size:16px;line-height:20px;font-weight:600;letter-spacing:normal;text-transform:none}
+ #stage #deck .c-acc .acc-map{height:108px;margin:4px 0;overflow:visible;display:flex;align-items:center;justify-content:center}
+ #stage #deck .acc-car-portrait{flex-shrink:0;transform:scale(.40);scale:1;transform-origin:center;margin:0}
+ #stage #deck .c-service svg{display:block;width:100%;height:58px;max-height:none;margin:6px 0 0;overflow:visible;transform:none}
+ #stage #deck .c-service .big{font-size:18px;font-weight:600;margin:6px 0}
+ #stage .mobile-card-indicator{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;align-items:center;gap:6px;height:8px;opacity:0;visibility:hidden}
+ #stage[data-mobile-cards-visible="true"] .mobile-card-indicator{opacity:1;visibility:visible}
+ #stage .mobile-card-indicator i{display:block;width:5px;height:5px;border-radius:50%;background:var(--vib-border-control)}
+ #stage .mobile-card-indicator i.active{width:18px;border-radius:4px;background:var(--vib-action)}
+}
+@media(max-width:360px){
+ #stage{--car-top:156px;--car-height:27svh}
+ #stage .car-intro h2{font-size:23px}
+ #stage #deck .c-acc .acc-map{height:86px}
+ #stage #deck .acc-car-portrait{transform:scale(.32)}
+ #stage #deck .c-service svg{height:44px}
+}
+@media(max-width:820px) and (min-height:800px){
+ #stage{--car-top:190px;--car-height:32svh}
+ #stage #deck .c-acc .acc-map{height:150px}
+ #stage #deck .acc-car-portrait{transform:scale(.55)}
+ #stage #deck .c-service svg{height:72px}
+}
+@media(max-width:820px){
+ #stage #deck .c-service .lbl{color:var(--vib-heading)}
+ #stage #deck .c-service svg{height:48px;margin-top:4px}
+ #stage #deck .c-service .big{margin-block:2px}
+ #stage #deck .c-service .record-alert{padding-block:5px;margin-block:4px 6px!important}
+ #stage #deck .c-service .record-list li{padding-block:3px}
+}
+@media(max-width:820px) and (min-height:800px){#stage #deck .c-service svg{height:72px}}
+/* Mobile lower-page carousel and registration refinements. */
+@media(max-width:820px){
+ .floating-registration{display:none!important}
+ #why .risk-toolbar{display:none}
+ .wf-content #why .problem-cards{grid-auto-columns:76vw;gap:16px;margin-top:24px;padding-bottom:4px;scrollbar-width:none}
+ #why .problem-cards::-webkit-scrollbar{display:none}
+ #why .risk-scroll-shell::after,#why .risk-scroll-shell::before{display:none}
+ #why .risk-mobile-indicators{display:flex;justify-content:center;gap:7px;margin-top:20px;height:8px;align-items:center}
+ #why .risk-mobile-indicators[hidden]{display:none}
+ #why .risk-mobile-indicators i{width:5px;height:5px;border-radius:50%;background:var(--vib-border-control)}
+ #why .risk-mobile-indicators i.active{width:18px;border-radius:4px;background:var(--vib-action)}
+ #pricing .buyer-benefits>li:first-child{border-top:0;padding-top:0}
+}
+@media(min-width:621px) and (max-width:820px){#pricing .buyer-benefits>li:nth-child(2){border-top:0;padding-top:0}}
+/* Sample report: artwork first, centered mobile copy and action. */
+@media(max-width:820px){
+ .wf-content #sample .split{grid-template-columns:minmax(0,1fr);gap:8px;text-align:center}
+ #sample .sample-cover{order:-1;width:100%;max-width:440px;justify-self:center;overflow:hidden}
+ #sample .split>div:first-child{padding-block:16px 24px;width:100%;justify-self:center}
+ .wf-content #sample h2,.wf-content #sample .split>div:first-child>p{margin-inline:auto}
+ #sample .actions{justify-content:center}
+ .wf-content #sample .button.primary::after{display:none}
+}
+/* Centered findings carousel: equal gutters and 90% neighboring cards. */
+@media(max-width:820px){
+ #stage #deck{padding-inline:14vw;scroll-padding-inline:14vw}
+ #stage #deck .card{flex-basis:72vw;width:72vw;padding-inline:14px;scroll-snap-align:center;scale:.9;transform-origin:center;transition:scale .35s cubic-bezier(.22,1,.36,1)}
+ #stage #deck .card.card-highlighted{scale:1}
+}
+@media(max-width:820px) and (prefers-reduced-motion:reduce){#stage #deck .card{transition:none}}
+/* A longer, continuous exit: car advances before the blurred final prompt. */
+@media(max-width:820px){
+ .stage-wrap{height:calc(100svh + 1400px)}
+ #stage[data-mobile-cards-visible="true"] #deck,#stage[data-mobile-cards-visible="true"] .mobile-card-indicator{opacity:calc(1 - var(--mobile-exit-fade,0))}
+ #stage .mobile-exit-blur{position:absolute;inset:0;z-index:6;pointer-events:none;background:var(--vib-surface);opacity:calc(var(--mobile-blur,0) * .42);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+ #stage #ready{z-index:8}
+}
+/* Mobile report reader shows full pages without the thumbnail rail. */
+@media(max-width:820px){
+ #sample-modal .report-page-list{display:none}
+ #sample-modal .report-reader-layout{grid-template-columns:minmax(0,1fr)}
+ #sample-modal .report-document-scroll{scrollbar-gutter:stable both-edges}
+}
+/* Shared record typography and stable odometer finding space. */
+@media(max-width:820px){
+ #stage #deck .record-list b,#stage #deck .record-list strong,#stage #deck .odometer-records,#stage #deck .record-details dt,#stage #deck .record-details dd{font-size:clamp(12px,1.5svh,14px);line-height:1.35}
+ #stage #deck .record-list span,#stage #deck .odometer-records td span,#stage #deck .odometer-records th{font-size:clamp(11px,1.3svh,12px);line-height:1.35}
+ #stage #deck .p-odo .odometer-drop{height:22px;min-height:22px;max-height:none!important;padding-block:0!important;margin-block:0 4px!important;overflow:visible}
+ #stage #deck .p-odo .record-alert{height:30px;min-height:30px;max-height:none!important;padding-block:7px!important;margin-block:6px 10px!important}
+ #stage #deck .c-service .record-alert{margin-bottom:16px!important}
+ #stage #deck .p-chal .record-list>li:nth-child(n+3){display:none}
+ #stage #deck .legal-visual{border:0;outline:0;color:var(--vib-text)}
+ #stage #deck .legal-foreground{filter:url(#mobile-legal-outline)}
+ #pricing .buyer-benefits-heading{margin-bottom:40px}
+}
+@media(max-width:820px){#stage #deck .legal-visual>svg{filter:contrast(2) drop-shadow(0 0 .3px var(--vib-text))}}
+/* Balanced mobile sample fan: two sheets either side of the centered cover. */
+@media(max-width:820px){
+ #sample .report-pivot{left:50%;top:calc(100% + 40px)}
+ #sample .report-fan .report-leaf{left:0;right:auto;translate:-50% 0;transform-origin:50% 100%}
+ #sample .report-leaf-4{--page-angle:-18deg;--page-lift:-12px;z-index:1}
+ #sample .report-leaf-3{--page-angle:-9deg;--page-lift:-6px;z-index:2}
+ #sample .report-leaf-2{--page-angle:9deg;--page-lift:-6px;z-index:2}
+ #sample .report-leaf-mobile-extra{--page-angle:18deg;--page-lift:-12px;z-index:1}
+ #sample .report-leaf-front{--page-angle:0deg;--page-lift:0px;z-index:5}
+ .wf-content :is(#why,#pricing,#sample,#how,#trust,#testimonials,#final,#faq).wf-section{padding-block:48px}
+ #sample .split>div:first-child{padding-bottom:0}
+}
+@media(max-width:820px){#sample .sample-cover{height:311px}}
+@media(max-width:620px){#sample .sample-cover{height:258px}}
+/* Larger mobile visuals, preserving the complete compositions and shared text scale. */
+@media(max-width:820px){
+ #stage #deck .c-acc .acc-map{height:148px}
+ #stage #deck .acc-car-portrait{transform:scale(.56)}
+ #stage #deck .c-service svg{height:67px}
+ #stage #deck .challan-print-visual{height:105px;--print-scale:.704698}
+ #stage #deck .challan-print-content{position:absolute;left:50%;top:0;width:180px;height:149px;transform:translateX(-50%) scale(var(--print-scale));transform-origin:top center}
+}
+@media(max-width:360px){
+ #stage #deck .c-acc .acc-map{height:120px}
+ #stage #deck .acc-car-portrait{transform:scale(.448)}
+ #stage #deck .challan-print-visual{height:69px;--print-scale:.463087}
+}
+@media(max-width:820px) and (min-height:800px){
+ #stage #deck .c-acc .acc-map{height:210px}
+ #stage #deck .acc-car-portrait{transform:scale(.77)}
+ #stage #deck .c-service svg{height:101px}
+ #stage #deck .challan-print-visual{height:140px;--print-scale:.939597}
+}
+/* Certification: heading, synchronized illustration, then swipeable step cards. */
+@media(max-width:820px){
+ #how .how-grid{display:flex;flex-direction:column;align-items:stretch;gap:0}
+ #how h2.center{margin-bottom:16px}
+ #how .cert-visual{order:-1;width:100%;position:relative;top:auto;margin:0 0 20px;background:transparent}
+ #how .steps{padding:0;width:100%;min-width:0}
+ #how .steps-tabs{position:relative;display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-padding-inline:0;scrollbar-width:none;overscroll-behavior-x:contain;padding:0 32px 6px 0;width:calc(100% + 16px);touch-action:pan-x pan-y}
+ #how .steps-tabs::-webkit-scrollbar{display:none}
+ #how .step{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;flex:0 0 calc(100% - 32px);width:auto;min-width:0;min-height:232px;padding:20px;gap:12px;border:1px solid var(--vib-border);border-radius:16px;background:var(--vib-surface);opacity:1;scroll-snap-align:start;scroll-snap-stop:always}
+ #how .step:last-child{border-bottom:1px solid var(--vib-border)}
+ #how .step.active{background:var(--vib-surface-subtle);border-color:var(--vib-link)}
+ #how .step-number{align-self:flex-start;font-size:16px;line-height:20px;font-weight:600}
+ #how .step strong{font-size:18px;line-height:24px}
+ #how .step>span>span{font-size:15px;line-height:22px}
+ #how .steps-track{display:block;position:relative;inset:auto;width:100%;height:3px;margin-bottom:16px}
+ #how .steps-track>span{transform:scaleX(var(--how-progress,0));transform-origin:left center}
+}
+@media(max-width:360px){#how .step{min-height:264px}}
+
+/* Common record: full-size centered title and balanced mobile scene padding. */
+@media(max-width:820px){
+ #common-record .record-stage,#common-record .record-scene{height:var(--record-mobile-height,700px);min-height:0}
+ #common-record .record-scene{transform:translateY(-50%);width:100%}
+ #common-record .record-scene>h2{font-size:36px;line-height:1.2;letter-spacing:-.02em;white-space:normal;text-align:center;padding:48px 16px 0;margin:0;width:100%;box-sizing:border-box}
+ #common-record .paper-stack{left:50%;top:var(--record-paper-top,210px);scale:1;transform:translateX(-50%) scale(var(--record-paper-scale,.53));transform-origin:top center}
+ #common-record .stamp-hand{width:290px;height:290px;right:-40px;bottom:65px}
+ #common-record.record-complete{height:var(--record-mobile-height,700px);min-height:0}
+}
+@media(max-width:620px){#common-record .record-scene>h2{font-size:32px}}
+@media(max-width:820px) and (prefers-reduced-motion:reduce){#common-record{height:var(--record-mobile-height,700px);min-height:0}}
+
+/* Mobile testimonials show a clearer next-card preview; closing cars cross the band. */
+@media(max-width:820px){
+ #testimonials .testimonial-controls{display:none}
+ .wf-content #testimonials .testimonial-card{flex-basis:76%;min-width:0}
+ #testimonials .testimonial-track{gap:16px}
+ .wf-content #final.wf-section{padding-bottom:0;position:relative;z-index:1;overflow:visible}
+ .wf-content #final .closing-figma{overflow:visible}
+ #final .closing-art{position:relative;top:auto;right:auto;width:calc(100% + 32px);max-width:620px;aspect-ratio:auto;margin:24px 0 0;left:auto;transform:none;align-self:center}
+ #final .closing-art::before{content:'';display:block;padding-top:43%}
+ .wf-content #final + #faq{padding-top:clamp(48px,16vw,100px)}
+ #final .closing-art .closing-cars{width:100%;left:50%;right:auto;top:0;transform:translateX(-50%)}
+ #final .closing-art .closing-seal{left:35.8%;top:-12%;width:31.02%}
+ #final .closing-art .closing-rings{top:58%;left:0;width:100%}
+}
+
+/* One record-row rhythm; service content keeps the same deliberate gaps. */
+@media(max-width:820px){
+ #stage #deck .card .record-list li,#stage #deck .card .odometer-records td,#stage #deck .card .record-details>div{padding-block:9px}
+ #stage #deck .card .record-list span,#stage #deck .card .odometer-records td span{margin-top:3px}
+ #stage #deck .card .record-alert{margin-bottom:16px!important}
+ #stage #deck .c-service svg{margin-block:16px 12px}
+ #stage #deck .c-service .big{margin-block:12px 16px}
+ #stage #deck .c-service .record-alert{margin-top:0!important}
+ #stage #deck .p-chal .challan-receipt-paper{animation:none;transform:translateY(90px)}
+ #stage #deck .p-chal.mobile-check-active .challan-receipt-paper{animation:challan-print 1.6s cubic-bezier(.22,1,.36,1) .15s both}
+ #sample .split>div:first-child>p{width:100%;text-align:center;margin-inline:auto}
+}
+@media(max-width:820px) and (prefers-reduced-motion:reduce){#stage #deck .p-chal .challan-receipt-paper{animation:none!important;transform:none}}
+
+/* Compact mobile certification flow while preserving readable step content. */
+@media(max-width:820px){
+ #how h2.center{margin-bottom:8px}
+ #how .cert-visual{height:calc(var(--cert-height,343px) - 64px);margin-bottom:8px}
+ #how .cert-art{top:-12px}
+ #how .steps-track{margin-bottom:8px}
+ #how .step{min-height:192px;padding:16px;gap:8px}
+ #how .step>span:last-child{gap:6px}
+ #how .step>span>span{line-height:21px}
+}
+@media(max-width:360px){#how .step{min-height:216px}}
+
+/* Smaller closing cars retain the side-car baseline at the band edge. */
+@media(max-width:820px){
+ #final .closing-art .closing-cars{transform:translateX(-50%) scale(.8);transform-origin:50% 64.5%}
+ .wf-content #final + #faq{padding-top:calc(clamp(48px,16vw,100px) + 24px)}
+}
+
+/* Certification progress follows the visible card width and has a clearer gap. */
+@media(max-width:820px){#how .steps-track{width:calc(100% - 48px);margin-bottom:16px}}

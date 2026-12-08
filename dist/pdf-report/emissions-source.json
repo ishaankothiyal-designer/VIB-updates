@@ -1,0 +1,27 @@
+{
+  "checked_on": "2026-12-07",
+  "scope": "Indian-market petrol passenger car; public standards, not a vehicle-specific lookup",
+  "report_as_of": "12 March, 2026",
+  "new_vehicle_norm": "BS-VI",
+  "new_vehicle_norm_from": "1 April 2020",
+  "bs_source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1595507&lang=2&reg=48",
+  "puc_reference": "https://transport.delhi.gov.in/sites/default/files/transport_data/Regarding%20Validity%20and%20Fee%20of%20PUC%20Certificate.pdf#page=3",
+  "puc_lookup": "https://puc.parivahan.gov.in/puc/views/PucCertificate.xhtml",
+  "puc_reference_scope": "BS-IV / BS-VI petrol four-wheelers",
+  "test_parameters": [
+    {"label": "Carbon monoxide · idle", "limit": "0.3%", "measured": null},
+    {"label": "Hydrocarbons · idle", "limit": "200 ppm", "measured": null},
+    {"label": "Carbon monoxide · high idle", "limit": "0.2%", "measured": null},
+    {"label": "Lambda · high idle", "limit": "1 ± 0.03*", "measured": null}
+  ],
+  "high_idle_rpm": "2,500 ± 200 rpm",
+  "lambda_note": "Or the manufacturer-declared range.",
+  "co2_g_per_km": null,
+  "vehicle_specific_lookup_performed": false,
+  "notes": [
+    "The BS-IV value is retained from the archived specification source. It conflicts with the illustrative 2024 model year and must not be relabelled as a verified BS-VI record.",
+    "PUCC expiry is retained from ownership data. No newer certificate, test date, certificate number, measured values or pass/fail result is available in the report.",
+    "Only the emissions table on page 3 of the Delhi Transport reference is used. Its older validity-period and fee information is not used.",
+    "No CO2 class, g/km estimate, tax band or access eligibility is inferred."
+  ]
+}

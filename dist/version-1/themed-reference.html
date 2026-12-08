@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Vehicle History Report · VIB</title>
+<meta name="description" content="Service records, accidents, odometer, challans, loans and RTO details for any Indian car — from just its number." />
+<link rel="stylesheet" href="themes.css">
+<link rel="stylesheet" href="reference.css">
+<link rel="stylesheet" href="vib-theme.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top" aria-label="VIB home">
+      <span class="logo-mark"><svg width="16" height="18" viewBox="0 0 16 18" fill="none"><path d="M8 1 1.5 3.6v4.9c0 4 2.7 7.5 6.5 8.5 3.8-1 6.5-4.5 6.5-8.5V3.6L8 1Z" fill="var(--vib-surface)"/><path d="m5 9 2.2 2.2L11.3 7" stroke="var(--vib-action)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      VIB <small>Vehicle History Report</small>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#inside">What's inside</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+    </nav>
+    <button class="btn btn-primary" data-focus-plate>Check a car</button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- ======= PINNED 3D STAGE ======= -->
+  <div class="stage-wrap" id="inside">
+    <div class="stage" id="stage">
+      <canvas id="car3d" aria-hidden="true"></canvas>
+      <svg class="fallback-car" viewBox="0 0 560 200" aria-hidden="true"><defs><linearGradient id="fb" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--vib-heading)"/><stop offset="1" stop-color="var(--vib-action-hover)"/></linearGradient></defs><ellipse cx="280" cy="182" rx="250" ry="12" fill="color-mix(in srgb, var(--vib-text) 13.33%, transparent)"/><path d="M40 140c0-22 14-34 40-38l70-10 60-40c18-11 38-16 60-16h70c26 0 46 8 64 22l42 34 50 8c20 4 34 18 34 40v12H40Z" fill="url(#fb)"/><path d="M220 58c14-9 30-14 48-14h56c20 0 38 7 52 18l26 22H190l30-26Z" fill="#c9d6ff"/><circle cx="140" cy="152" r="30" fill="var(--vib-text)"/><circle cx="140" cy="152" r="14" fill="#c7cbd6"/><circle cx="430" cy="152" r="30" fill="var(--vib-text)"/><circle cx="430" cy="152" r="14" fill="#c7cbd6"/></svg>
+      <svg class="links" id="links" aria-hidden="true"></svg>
+      <div id="hotspots"></div>
+
+      <div class="hero" id="hero">
+        <div class="wrap">
+          <div class="hero-copy">
+            <span class="eyebrow"><b>NEW</b> Express reports in ~10 minutes</span>
+            <h1>Every used car has a past. <em>Read it before you pay.</em></h1>
+            <p class="lede">Service records, accidents, odometer, challans, loans and RTO details for any Indian car — from just its registration number.</p>
+            <form class="plate-form" data-plate-form novalidate>
+              <label class="plate"><span class="plate-ind" aria-hidden="true"><i></i>IND</span>
+                <span class="sr">Registration number</span>
+                <input name="reg" autocomplete="off" inputmode="text" placeholder="HR 26 DQ 4021" maxlength="13" required />
+              </label>
+              <button class="btn btn-primary" type="submit">Get report <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            </form>
+            <p class="form-note" data-note>Just the number plate — no RC copy needed</p>
+            <div class="trust">
+              <span><svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1.5 9.9 5.4l4.3.6-3.1 3 .7 4.3L8 11.3l-3.8 2 .7-4.3-3.1-3 4.3-.6L8 1.5Z" fill="#f5b400"/></svg><b>3 lakh+</b> reports bought</span>
+              <span><span class="bolt"><span class="o"></span></span><b>90%</b> Express reports in 10 min</span>
+              <span><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1 2.5 3.2v4.2c0 3.4 2.3 6.4 5.5 7.3 3.2-.9 5.5-3.9 5.5-7.3V3.2L8 1Z" stroke="var(--vib-success)" stroke-width="1.6"/><path d="m5.6 8 1.6 1.6 3.2-3.2" stroke="var(--vib-success)" stroke-width="1.6" stroke-linecap="round"/></svg>Money-back guarantee</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-cue" id="cue"><i></i>Scroll to look inside</div>
+
+      <div class="stage-title" id="stitle">
+        <h2>Six checks. One report.<br>Zero surprises.</h2>
+        <p>Hover a card to see where it lives on the car</p>
+      </div>
+      <span class="sample-tag" id="stag">Sample report · illustrative data</span>
+
+      <div class="deck" id="deck">
+        <!-- report preview -->
+        <div class="card c-preview" data-in=".14" data-depth=".9" data-from="-140,-40" data-anchor="cabin">
+          <div class="pv-head">
+            <div class="pv-car"><svg width="26" height="14" viewBox="0 0 26 14" fill="none"><path d="M2 10.5c0-1.6 1-2.6 2.8-2.9l4.4-.7 3.6-3c1.2-.9 2.7-1.4 4.2-1.4h2.6c1.8 0 3.2.6 4.3 1.7l1.6 2.4c.3.5.5 1 .5 1.6v3.3H2v-1Z" fill="var(--vib-action)"/><circle cx="7" cy="11.5" r="2.2" fill="var(--vib-text)"/><circle cx="20" cy="11.5" r="2.2" fill="var(--vib-text)"/></svg></div>
+            <div><b>Maruti Suzuki Swift</b><span>VXi · Petrol · 2019</span></div>
+            <span class="tag-s">Sample</span>
+          </div>
+          <ul class="pv-checks">
+            <li style="transition-delay:.05s"><span class="tick"><svg width="10" height="10" viewBox="0 0 10 10"><path d="m2 5.2 2 2L8 3" stroke="var(--vib-success)" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></span>Service records<em>9 visits</em></li>
+            <li style="transition-delay:.15s"><span class="tick"><svg width="10" height="10" viewBox="0 0 10 10"><path d="m2 5.2 2 2L8 3" stroke="var(--vib-success)" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></span>Odometer check<em>Consistent</em></li>
+            <li style="transition-delay:.25s"><span class="tick w"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M5 2v3.6M5 7.8v.1" stroke="var(--vib-attention)" stroke-width="1.8" stroke-linecap="round"/></svg></span>Accidental history<em class="w">1 minor</em></li>
+            <li style="transition-delay:.35s"><span class="tick"><svg width="10" height="10" viewBox="0 0 10 10"><path d="m2 5.2 2 2L8 3" stroke="var(--vib-success)" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></span>Pending challans<em>None</em></li>
+            <li style="transition-delay:.45s"><span class="tick"><svg width="10" height="10" viewBox="0 0 10 10"><path d="m2 5.2 2 2L8 3" stroke="var(--vib-success)" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></span>Legal cases<em>Clear</em></li>
+            <li style="transition-delay:.55s"><span class="tick"><svg width="10" height="10" viewBox="0 0 10 10"><path d="m2 5.2 2 2L8 3" stroke="var(--vib-success)" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></span>Car RTO details<em>2nd owner</em></li>
+          </ul>
+        </div>
+
+        <!-- service history -->
+        <div class="card c-service" data-in=".19" data-depth=".6" data-from="-120,60" data-anchor="hood">
+          <div class="lbl">Service history</div>
+          <div class="big"><span data-count="9">0</span> visits</div>
+          <svg viewBox="0 0 210 64" fill="none" aria-hidden="true">
+            <path d="M4 30h202" stroke="#9ec3e8" stroke-dasharray="2 4"/>
+            <path d="M4 58h202" stroke="#f0c25a" stroke-dasharray="2 4"/>
+            <polyline points="8,40 40,34 72,30 104,26 136,22" stroke="#2f7fb8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <polyline points="136,22 168,46 200,16" stroke="#e0a526" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <g fill="#2f7fb8"><circle cx="8" cy="40" r="4.5"/><circle cx="40" cy="34" r="4.5"/><circle cx="72" cy="30" r="4.5"/><circle cx="104" cy="26" r="4.5"/><circle cx="136" cy="22" r="4.5"/><circle cx="200" cy="16" r="4.5"/></g>
+            <circle cx="168" cy="46" r="4.5" fill="#e0a526"/>
+          </svg>
+          <div class="days"><span>'19</span><span>'20</span><span>'21</span><span>'22</span><span>'23</span><span>'24</span><span>'25</span></div>
+          <span class="chip">1 gap · otherwise regular</span>
+        </div>
+
+        <!-- pills -->
+        <div class="card pill p-odo" data-in=".23" data-depth=".8" data-from="140,-30" data-anchor="cabin">
+          <span class="fillbar"></span>
+          <span class="pi"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 14a7 7 0 1 1 14 0" stroke="var(--vib-success)" stroke-width="2" stroke-linecap="round"/><path d="m10 14 3.5-4.5" stroke="var(--vib-success)" stroke-width="2" stroke-linecap="round"/><circle cx="10" cy="14" r="1.6" fill="var(--vib-success)"/></svg></span>
+          <span class="pt"><span>Odometer</span><b><span data-count="42310" data-fmt="in">0</span> km</b></span>
+        </div>
+        <div class="card pill p-chal" data-in=".26" data-depth=".7" data-from="160,0" data-anchor="front">
+          <span class="fillbar"></span>
+          <span class="pi"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="3" y="4" width="14" height="13" rx="2.5" stroke="var(--vib-text)" stroke-width="2"/><path d="M7 2.5v3M13 2.5v3M6.5 10.5l2.2 2.2 4.6-4.4" stroke="var(--vib-text)" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <span class="pt"><span>Pending challans</span><b>₹0</b></span>
+        </div>
+        <div class="card pill p-legal" data-in=".29" data-depth=".9" data-from="180,30" data-anchor="roof">
+          <span class="fillbar"></span>
+          <span class="pi"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 3v14M5 17h10M4 7h12M4 7l-2 5h4L4 7Zm12 0-2 5h4l-2-5Z" stroke="var(--vib-text)" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg></span>
+          <span class="pt"><span>Loan &amp; legal</span><b>All clear</b></span>
+        </div>
+
+        <!-- accident -->
+        <div class="card c-acc" data-in=".33" data-depth=".6" data-from="140,80" data-anchor="rear">
+          <div class="acc-h"><span class="ic"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 2 1.5 15h15L9 2Z" stroke="var(--vib-attention)" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 7v3.5M9 12.6v.1" stroke="var(--vib-attention)" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <div><b>Insurance claims</b><span>1 minor · Jun 2023</span></div></div>
+          <div class="acc-map">
+            <svg width="190" height="78" viewBox="0 0 190 78" fill="none" aria-hidden="true">
+              <rect x="18" y="12" width="154" height="54" rx="22" fill="var(--vib-surface)" stroke="#c4cad4" stroke-width="2"/>
+              <rect x="62" y="20" width="56" height="38" rx="10" fill="#e5e9f0"/>
+              <path d="M58 22c-8 4-8 30 0 34M122 22c8 4 8 30 0 34" stroke="#c4cad4" stroke-width="2"/>
+              <rect x="34" y="6" width="22" height="8" rx="3" fill="#475569"/><rect x="134" y="6" width="22" height="8" rx="3" fill="#475569"/>
+              <rect x="34" y="64" width="22" height="8" rx="3" fill="#475569"/><rect x="134" y="64" width="22" height="8" rx="3" fill="#475569"/>
+              <path class="dmg" d="M160 20c10 5 14 14 14 19s-4 14-14 19" stroke="var(--vib-attention)" stroke-width="6" stroke-linecap="round"/>
+              <text x="8" y="44" font-size="9" fill="#94a3b8" font-family="IBM Plex Sans">FRONT</text>
+            </svg>
+          </div>
+          <div class="acc-f"><div><span>Repair</span><b>Rear bumper</b></div><div><span>Claim</span><b>₹<span data-count="18400" data-fmt="in">0</span></b></div></div>
+        </div>
+
+        <!-- express -->
+        <div class="card c-exp" data-in=".37" data-depth="1" data-from="-120,90">
+          <div class="bolt-big"><span class="bolt xl"><span class="o"></span></span></div>
+          <div class="big">8m 12s</div>
+          <div class="lbl">Express delivery</div>
+        </div>
+
+        <!-- RTO row -->
+        <div class="card c-rto" data-in=".40" data-depth=".5" data-from="0,120" data-anchor="rearplate">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="2" y="5" width="18" height="12" rx="3" stroke="var(--vib-action)" stroke-width="2"/><path d="M6 11h10" stroke="var(--vib-action)" stroke-width="2" stroke-linecap="round"/></svg>
+          <div><b>RTO details</b><span>DL-3C · 2nd owner · Insured till Mar '27</span></div>
+          <svg class="chev" width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="m7 4 5 5-5 5" stroke="var(--vib-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+
+      <div class="hud" id="hud" aria-hidden="true">
+        <div class="hud-top"><span id="hudTxt">Reading service records…</span><b id="hudPct">0%</b></div>
+        <div class="hud-bar"><i id="hudBar"></i></div>
+      </div>
+
+      <div class="ready" id="ready">
+        <div class="ready-top"><span class="ok"><svg width="20" height="20" viewBox="0 0 20 20"><path d="m5 10.5 3.2 3.2L15 7" stroke="var(--vib-success)" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div><b>That's what a report looks like.</b><span>Now get the real one for the car you're buying.</span></div></div>
+        <form class="plate-form" data-plate-form novalidate>
+          <label class="plate"><span class="plate-ind" aria-hidden="true"><i></i>IND</span><span class="sr">Registration number</span>
+            <input name="reg" autocomplete="off" placeholder="Enter car number" maxlength="13" required /></label>
+          <button class="btn btn-primary" type="submit">Check now</button>
+        </form>
+        <p class="form-note" data-note></p>
+      </div>
+
+      <nav class="chapters" id="chapters" aria-label="Story progress">
+        <button data-go="0"><span>Your car</span><i></i></button>
+        <button data-go=".3"><span>6 checks</span><i></i></button>
+        <button data-go=".7"><span>Scan</span><i></i></button>
+        <button data-go=".93"><span>Report</span><i></i></button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ======= COMPARE ======= -->
+  <section id="compare">
+    <div class="wrap">
+      <div class="kicker reveal">Why check</div>
+      <h2 class="h reveal">The seller's story, <br>and the car's record.</h2>
+      <p class="sub reveal">Sellers aren't always lying — they often just don't know. The records do.<span class="drag-hint"> Drag to compare.</span></p>
+      <div class="compare reveal" id="cmp">
+        <div class="cmp-side cmp-seller">
+          <h3>What the seller says</h3>
+          <div class="t">“Clean car, single owner.”</div>
+          <div class="cmp-list">
+            <div class="bub">Never been in an accident</div>
+            <div class="bub">Driven only 30,000 km</div>
+            <div class="bub">Single owner from day one</div>
+            <div class="bub">No pending fines, no loan</div>
+          </div>
+        </div>
+        <div class="cmp-side cmp-report">
+          <h3>What the report shows</h3>
+          <div class="t">The full picture.</div>
+          <div class="cmp-list">
+            <div class="bub">Front-left claim, Nov 2022<span class="flag r">Accident</span></div>
+            <div class="bub">48,900 km at last service<span class="flag r">Mismatch</span></div>
+            <div class="bub">Transferred once in 2021<span class="flag r">2nd owner</span></div>
+            <div class="bub">₹2,500 in pending challans<span class="flag r">Due</span></div>
+          </div>
+        </div>
+        <div class="cmp-handle"><i><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="m8 6-5 5 5 5M14 6l5 5-5 5" stroke="var(--vib-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></div>
+        <input type="range" min="4" max="96" value="50" aria-label="Compare seller claims with report" id="cmpRange" />
+      </div>
+      <p class="cmp-note">Illustrative example.</p>
+    </div>
+  </section>
+
+  <!-- ======= HOW ======= -->
+  <section id="how" style="padding-top:0">
+    <div class="wrap">
+      <div class="kicker reveal">How it works</div>
+      <h2 class="h reveal">From number plate to full history in minutes.</h2>
+      <div class="steps">
+        <div class="step reveal"><div class="n">01</div><h3>Enter the car number</h3><p>Just the registration number from the plate or the listing. No RC copy or owner consent needed.</p>
+          <div class="vis"><span class="mini-plate"><i></i><span class="typing" id="typer"></span></span></div></div>
+        <div class="step reveal" style="transition-delay:.08s"><div class="n">02</div><h3>Pick Standard or Express</h3><p>Pay securely with UPI, card or net banking.</p>
+          <div class="vis upi"><span>UPI</span><span>Card</span><span>Net banking</span></div></div>
+        <div class="step reveal" style="transition-delay:.16s"><div class="n">03</div><h3>Get your report</h3><p>Express: 90% of reports land within 10 minutes. Standard: within 24 hours.</p>
+          <div class="vis timer"><span class="bolt xl" style="width:32px;height:32px"><span class="o"></span></span><b id="clock">00:00</b></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= PRICING ======= -->
+  <section id="pricing" style="padding-top:0">
+    <div class="wrap">
+      <div class="kicker reveal">Pricing</div>
+      <h2 class="h reveal">Less than a tank of fuel. <br>Could save you lakhs.</h2>
+      <div class="pricing">
+        <div class="plan reveal">
+          <h3>Standard</h3>
+          <p class="when">Report within 24 hours</p>
+          <div class="price"><b>₹800</b><small>incl. GST</small></div>
+          <ul>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="m3 8.4 3 3L13 4.6" stroke="var(--vib-success)" stroke-width="2" fill="none" stroke-linecap="round"/></svg>All six checks</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="m3 8.4 3 3L13 4.6" stroke="var(--vib-success)" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Full refund if records aren't found</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="m3 8.4 3 3L13 4.6" stroke="var(--vib-success)" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Shareable PDF report</li>
+          </ul>
+          <button class="btn btn-ghost" data-plan="standard">Choose Standard</button>
+        </div>
+        <div class="plan best reveal" style="transition-delay:.08s">
+          <span class="ribbon">Most picked</span>
+          <h3>Express <span class="express-badge"><span class="bolt"><span class="o"></span></span><span class="express-label">Express<span class="express-label-shine" aria-hidden="true">Express</span></span></span></h3>
+          <p class="when">90% of reports in 10 minutes</p>
+          <div class="price"><b>₹900</b><small>incl. GST</small></div>
+          <ul>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="m3 8.4 3 3L13 4.6" stroke="var(--vib-success)" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Everything in Standard</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="m3 8.4 3 3L13 4.6" stroke="var(--vib-success)" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Priority processing — decide before the seller moves on</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="m3 8.4 3 3L13 4.6" stroke="var(--vib-success)" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Money-back guarantee if we miss the promise</li>
+          </ul>
+          <button class="btn btn-primary" data-plan="express">Choose Express</button>
+        </div>
+      </div>
+      <div class="coupon reveal">🎉 First report? Use <code>WLCM99</code> for ₹99 off</div>
+    </div>
+  </section>
+
+  <!-- ======= STATS ======= -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="stats reveal">
+        <div class="stat"><b><span data-count="3" data-stat>0</span>L+</b><span>reports bought by people across India</span></div>
+        <div class="stat"><b><span data-count="90" data-stat>0</span>%</b><span>of Express reports delivered within 10 minutes</span></div>
+        <div class="stat"><b><span data-count="6" data-stat>0</span></b><span>checks in every report — from service visits to court cases</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FAQ ======= -->
+  <section id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="kicker reveal">FAQ</div>
+      <h2 class="h reveal">Good questions.</h2>
+      <div class="faq reveal">
+        <details open><summary>Where does the data come from?</summary><p>Authorised service-centre records, insurance claim history, the government vehicle registry (RTO) and traffic challan systems, plus court and loan records — stitched into one easy report.</p></details>
+        <details><summary>Can I check a car I don't own yet?</summary><p>Yes. That's exactly what it's for. All you need is the registration number — from the number plate or the listing.</p></details>
+        <details><summary>What if no records are found?</summary><p>If we can't find the car's records, you get a full refund. With Express, if the report misses its delivery promise, the money-back guarantee applies.</p></details>
+        <details><summary>Can I see a sample first?</summary><p>Yes — scroll back up to see what each section of the report looks like, or open the sample report on the checkout page before you pay.</p></details>
+        <details><summary>How long is the report valid?</summary><p>It's yours to keep. Download the PDF and share it with family, your mechanic or the seller.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FINAL CTA ======= -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="final reveal">
+        <h2>Don't buy a stranger's car blind.</h2>
+        <p>Two minutes and one number plate between you and the full story.</p>
+        <form class="plate-form" data-plate-form novalidate>
+          <label class="plate"><span class="plate-ind" aria-hidden="true"><i></i>IND</span><span class="sr">Registration number</span>
+            <input name="reg" autocomplete="off" placeholder="HR 26 DQ 4021" maxlength="13" required /></label>
+          <button class="btn btn-primary" type="submit">Get report</button>
+        </form>
+        <p class="form-note" data-note></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 VIB · Vehicle History Report</span><span>Sample data shown on this page is illustrative.</span></div></footer>
+
+<div class="mcta" id="mcta"><button class="btn btn-primary" data-focus-plate>Check a car's history</button></div>
+
+<div class="sheet-bg" id="sheetBg"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <h3 id="sheetTitle">Choose your report</h3>
+  <p class="for">For <b id="sheetReg">—</b></p>
+  <label class="opt"><input type="radio" name="plan" value="express" checked />
+    <span><span class="ot">In ~10 minutes <span class="express-badge"><span class="bolt"><span class="o"></span></span><span class="express-label">Express<span class="express-label-shine" aria-hidden="true">Express</span></span></span></span>
+      <span class="od">90% of users get it within 10 mins</span><span class="og">Money-back guarantee</span></span>
+    <span class="op">₹900</span></label>
+  <label class="opt"><input type="radio" name="plan" value="standard" />
+    <span><span class="ot">Within 24 hours</span><span class="od">Standard report</span></span>
+    <span class="op">₹800</span></label>
+  <div class="bill"><span>✓ WLCM99 applied</span><span>−₹99</span></div>
+  <button class="btn btn-primary" id="payBtn">Continue · ₹801</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ===================== page UI + scroll story ===================== -->
+<script>
+// Where "Continue" should send people. Leave null to show a toast instead.
+// Example: (reg, plan) => `https://www.example.com/vhr/checkout?reg=${reg}&plan=${plan}`
+const CHECKOUT_URL = null;
+
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const ease = t => 1 - Math.pow(1 - t, 3);
+const smooth = (a, b, v) => { const t = clamp((v - a) / (b - a)); return t * t * (3 - 2 * t); };
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const isMobile = () => innerWidth <= 820;
+
+/* ---------- toast ---------- */
+let toastT;
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2600); }
+
+/* ---------- plate input ---------- */
+function fmtPlate(raw) {
+  const s = raw.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 11);
+  const bh = s.match(/^(\d{2})(BH)(\d{0,4})([A-Z]{0,2})$/);                 // BH series: 22 BH 1234 AA
+  if (bh) return [bh[1], bh[2], bh[3], bh[4]].filter(Boolean).join(' ');
+  const m = s.match(/^([A-Z]{0,2})(\d{0,2})([A-Z]{0,3})(\d{0,4})$/);
+  return m ? [m[1], m[2], m[3], m[4]].filter(Boolean).join(' ') : s;
+}
+const validPlate = v => { const s = v.replace(/\s/g, ''); return /^[A-Z]{2}\d{1,2}[A-Z]{0,3}\d{1,4}$/.test(s) || /^\d{2}BH\d{4}[A-Z]{1,2}$/.test(s); };
+
+$$('[data-plate-form]').forEach(form => {
+  const input = $('input', form), note = form.nextElementSibling;
+  const defaultNote = note?.textContent || '';
+  input.addEventListener('input', () => {
+    const pos = input.value.length === input.selectionStart;
+    input.value = fmtPlate(input.value);
+    if (pos) input.setSelectionRange(input.value.length, input.value.length);
+    form.classList.remove('err'); if (note) { note.classList.remove('err'); note.textContent = defaultNote; }
+  });
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    if (!validPlate(input.value)) {
+      form.classList.remove('err'); void form.offsetWidth; form.classList.add('err');
+      if (note) { note.classList.add('err'); note.textContent = 'That doesn’t look like a car number. Try something like HR 26 DQ 4021.'; }
+      input.focus(); return;
+    }
+    openSheet(input.value);
+  });
+});
+
+/* ---------- plan sheet ---------- */
+const PRICES = { express: 900, standard: 800 }, COUPON = 99;
+let sheetReg = '';
+function openSheet(reg, plan) {
+  sheetReg = reg;
+  $('#sheetReg').textContent = reg;
+  if (plan) $(`#sheet input[value="${plan}"]`).checked = true;
+  updatePay();
+  $('#sheet').classList.add('open'); $('#sheetBg').classList.add('open');
+  setTimeout(() => $('#payBtn').focus(), 200);
+}
+function closeSheet() { $('#sheet').classList.remove('open'); $('#sheetBg').classList.remove('open'); }
+function plan() { return $('#sheet input[name="plan"]:checked').value; }
+function updatePay() { $('#payBtn').textContent = `Continue · ₹${PRICES[plan()] - COUPON}`; }
+$$('#sheet input[name="plan"]').forEach(i => i.addEventListener('change', updatePay));
+$('#sheetBg').addEventListener('click', closeSheet);
+addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet(); });
+$('#payBtn').addEventListener('click', () => {
+  const reg = sheetReg.replace(/\s/g, '');
+  if (CHECKOUT_URL) location.href = CHECKOUT_URL(reg, plan());
+  else { closeSheet(); toast(`${plan() === 'express' ? 'Express' : 'Standard'} report for ${sheetReg} — connect CHECKOUT_URL to go to payment`); }
+});
+$$('[data-plan]').forEach(b => b.addEventListener('click', () => {
+  const filled = $$('[data-plate-form] input').map(i => i.value).find(validPlate);
+  if (filled) return openSheet(filled, b.dataset.plan);
+  focusPlate(); toast('Enter the car number first');
+}));
+function focusPlate() {
+  scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+  setTimeout(() => $('#hero input').focus({ preventScroll: true }), reduce ? 0 : 500);
+}
+$$('[data-focus-plate]').forEach(b => b.addEventListener('click', focusPlate));
+
+/* ---------- count up ---------- */
+function countUp(el, dur = 1100) {
+  if (el._done) return; el._done = true;
+  const to = +el.dataset.count, inr = el.dataset.fmt === 'in', t0 = performance.now();
+  const f = n => inr ? Math.round(n).toLocaleString('en-IN') : Math.round(n);
+  if (reduce) { el.textContent = f(to); return; }
+  (function tick(now) { const t = clamp((now - t0) / dur); el.textContent = f(to * ease(t)); if (t < 1) requestAnimationFrame(tick); })(t0);
+}
+
+/* ---------- reveal on scroll ---------- */
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add('in'); $$('[data-stat]', e.target).forEach(n => countUp(n, 1400));
+  io.unobserve(e.target);
+}), { threshold: .18 });
+$$('.reveal').forEach(el => io.observe(el));
+
+/* ---------- compare slider ---------- */
+const cmp = $('#cmp'), cmpR = $('#cmpRange');
+cmpR.addEventListener('input', () => { cmp.style.setProperty('--pos', cmpR.value + '%'); cmp._touched = true; });
+new IntersectionObserver(([e], o) => {               // one-time nudge so people see it moves
+  if (!e.isIntersecting || reduce) return; o.disconnect();
+  const t0 = performance.now();
+  (function nudge(now) {
+    if (cmp._touched) return;
+    const t = clamp((now - t0) / 1800); const v = 50 + Math.sin(t * Math.PI * 2) * 22 * (1 - t);
+    cmp.style.setProperty('--pos', v + '%'); cmpR.value = v; if (t < 1) requestAnimationFrame(nudge);
+  })(t0);
+}, { threshold: .5 }).observe(cmp);
+
+/* ---------- how-it-works mini animations ---------- */
+(function typer() {
+  const el = $('#typer'), word = 'HR 26 DQ 4021'; let i = 0, dir = 1;
+  if (reduce) { el.textContent = word; return; }
+  setInterval(() => { i += dir; if (i > word.length + 8) dir = -1; if (i <= 0) dir = 1; el.textContent = word.slice(0, clamp(i, 0, word.length)); }, 140);
+})();
+(function clock() {
+  const el = $('#clock'); let s = 0;
+  setInterval(() => { s = (s + 7) % 612; el.textContent = `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`; }, 120);
+})();
+
+/* ---------- nav + mobile cta ---------- */
+addEventListener('scroll', () => {
+  $('#nav').classList.toggle('scrolled', scrollY > 20);
+  const pastStage = scrollY > wrapEl.offsetTop + wrapEl.offsetHeight - innerHeight * .6;
+  $('#mcta').classList.toggle('show', pastStage && scrollY < document.body.scrollHeight - innerHeight * 1.6);
+}, { passive: true });
+
+/* ================= the pinned stage ================= */
+const wrapEl = $('.stage-wrap'), stage = $('#stage'), svg = $('#links'), hsLayer = $('#hotspots');
+const cards = $$('.card', $('#deck'));
+const hero = $('#hero'), cue = $('#cue'), stitle = $('#stitle'), stag = $('#stag'), hud = $('#hud'), ready = $('#ready');
+const chapters = $$('#chapters button');
+const SCAN_TXT = ['Reading service records…', 'Checking odometer readings…', 'Pulling insurance claims…', 'Looking up RTO & ownership…', 'Checking challans…', 'Searching loan & court records…'];
+const NS = 'http://www.w3.org/2000/svg';
+
+let target = 0, sp = 0, mx = 0, my = 0, tmx = 0, tmy = 0, hoverAnchor = null, stageVisible = true;
+
+cards.forEach(c => {
+  const [fx, fy] = (c.dataset.from || '0,80').split(',').map(Number);
+  Object.assign(c, { _in: +c.dataset.in, _d: +c.dataset.depth || .5, _fx: fx, _fy: fy, _rx: 0, _ry: 0, _trx: 0, _try: 0 });
+  if (c.dataset.anchor) {
+    c._path = document.createElementNS(NS, 'path'); c._path.setAttribute('pathLength', '1'); svg.appendChild(c._path);
+    c._hs = document.createElement('button'); c._hs.className = 'hs'; c._hs.setAttribute('aria-label', 'Highlight ' + c.querySelector('b, .lbl')?.textContent);
+    hsLayer.appendChild(c._hs);
+    c._hs.addEventListener('mouseenter', () => setHover(c, true)); c._hs.addEventListener('mouseleave', () => setHover(c, false));
+    c._hs.addEventListener('click', () => { c.animate([{ filter: 'brightness(1)' }, { filter: 'brightness(1.08)' }, { filter: 'brightness(1)' }], 500); setHover(c, true); setTimeout(() => setHover(c, false), 1200); });
+  }
+  c.addEventListener('pointermove', e => {
+    const r = c.getBoundingClientRect();
+    c._trx = -((e.clientY - r.top) / r.height - .5) * 10; c._try = ((e.clientX - r.left) / r.width - .5) * 12;
+  });
+  c.addEventListener('mouseenter', () => setHover(c, true));
+  c.addEventListener('mouseleave', () => { c._trx = c._try = 0; setHover(c, false); });
+});
+function setHover(c, on) {
+  c.classList.toggle('on', on); c._path?.classList.toggle('on', on); c._hs?.classList.toggle('on', on);
+  hoverAnchor = on ? c.dataset.anchor || null : (hoverAnchor === c.dataset.anchor ? null : hoverAnchor);
+}
+
+function readScroll() {
+  const r = wrapEl.getBoundingClientRect();
+  target = clamp(-r.top / (r.height - innerHeight));
+}
+addEventListener('scroll', readScroll, { passive: true });
+addEventListener('resize', () => { readScroll(); sizeSvg(); });
+stage.addEventListener('pointermove', e => { tmx = e.clientX / innerWidth * 2 - 1; tmy = e.clientY / innerHeight * 2 - 1; });
+new IntersectionObserver(([e]) => stageVisible = e.isIntersecting).observe(stage);
+
+chapters.forEach(b => b.addEventListener('click', () => {
+  const r = wrapEl.getBoundingClientRect(), top = scrollY + r.top;
+  scrollTo({ top: top + (+b.dataset.go) * (r.height - innerHeight), behavior: reduce ? 'auto' : 'smooth' });
+}));
+
+function sizeSvg() { svg.setAttribute('viewBox', `0 0 ${stage.clientWidth} ${stage.clientHeight}`); }
+sizeSvg(); readScroll();
+
+// Fallback anchor positions (fraction of stage) when 3D is unavailable
+const FALLBACK = { hood: [.36, .5], front: [.3, .55], cabin: [.5, .44], roof: [.52, .4], rear: [.72, .52], rearplate: [.74, .56] };
+
+function frame(now) {
+  requestAnimationFrame(frame);
+  sp += (target - sp) * (reduce ? 1 : .09);
+  mx += (tmx - mx) * .06; my += (tmy - my) * .06;
+  if (!stageVisible) return;
+
+  const W = stage.clientWidth, H = stage.clientHeight, mob = isMobile();
+  const scanP = clamp((sp - .6) / .2);
+  const scanning = scanP > 0 && scanP < 1;
+
+  // 3D car
+  let anchors = null;
+  if (window.CAR) anchors = window.CAR.frame({ sp, mx, my, hoverAnchor, scanP, mobile: mob, time: now / 1000, reduce });
+
+  // hero + overlays
+  const heroOut = smooth(.03, .13, sp);
+  hero.style.opacity = 1 - heroOut; hero.style.transform = `translateY(${-50 * heroOut}px)`;
+  hero.style.visibility = heroOut > .99 ? 'hidden' : 'visible';
+  cue.style.opacity = 1 - smooth(0, .03, sp);
+  const titleA = smooth(.17, .25, sp) * (1 - smooth(.56, .61, sp));
+  stitle.style.opacity = titleA; stag.style.opacity = smooth(.15, .22, sp) * (1 - smooth(.8, .86, sp));
+  const hudA = smooth(.58, .62, sp) * (1 - smooth(.8, .83, sp));
+  hud.style.opacity = hudA;
+  $('#hudPct').textContent = Math.round(scanP * 100) + '%';
+  $('#hudBar').style.width = scanP * 100 + '%';
+  $('#hudTxt').textContent = scanP >= 1 ? 'All checks done' : SCAN_TXT[Math.min(5, Math.floor(scanP * 6))];
+  const readyA = smooth(.84, .9, sp);
+  ready.style.opacity = readyA; ready.style.transform = `translateX(-50%) translateY(${(1 - readyA) * 30}px)`;
+  ready.style.pointerEvents = readyA > .5 ? 'auto' : 'none';
+  const ch = sp < .14 ? 0 : sp < .58 ? 1 : sp < .82 ? 2 : 3;
+  chapters.forEach((b, i) => b.classList.toggle('on', i === ch));
+
+  // cards: fly in, parallax, tilt; dim while scanning, step aside for the CTA
+  const dim = 1 - .6 * smooth(.58, .64, sp) * (1 - smooth(.8, .84, sp));
+  const away = smooth(.84, .92, sp);
+  cards.forEach(c => {
+    if (getComputedStyle(c).display === 'none') { c._path && (c._path.style.opacity = 0); c._hs && (c._hs.style.opacity = 0); return; }
+    const t = reduce ? 1 : ease(clamp((sp - c._in) / .08));
+    c._rx += (c._trx - c._rx) * .15; c._ry += (c._try - c._ry) * .15;
+    const px = -mx * 16 * c._d, py = -my * 12 * c._d;
+    const ax = c.offsetLeft + c.offsetWidth / 2 < W / 2 ? -1 : 1;     // which side to slide off to
+    const awayX = ax * 60 * away, fade = 1 - .55 * away;
+    c.style.transform = `translate3d(${c._fx * (1 - t) + px + awayX}px,${c._fy * (1 - t) + py}px,0) scale(${.9 + .1 * t}) rotateX(${c._rx}deg) rotateY(${c._ry}deg)`;
+    c.style.opacity = t * dim * fade;
+    c.style.pointerEvents = t > .6 && readyA < .5 ? 'auto' : 'none';
+    if (t > .9) { $$('[data-count]', c).forEach(n => countUp(n)); c.classList.contains('c-preview') && c.classList.add('live'); }
+
+    if (!c._path) return;
+    const lineT = reduce ? 1 : clamp((sp - c._in - .05) / .06);
+    let a = anchors && anchors[c.dataset.anchor];
+    if (!a) { const f = FALLBACK[c.dataset.anchor]; a = { x: f[0] * W, y: f[1] * H, vis: 1 }; }
+    // start point = edge of card closest to the anchor
+    const sr = stage.getBoundingClientRect(), r = c.getBoundingClientRect();
+    const L = r.left - sr.left, T = r.top - sr.top, R = L + r.width, B = T + r.height;
+    let sx, sy, horiz = true;
+    if (a.x > R) { sx = R; sy = clamp(a.y, T + 18, B - 18); }
+    else if (a.x < L) { sx = L; sy = clamp(a.y, T + 18, B - 18); }
+    else { horiz = false; sx = clamp(a.x, L + 18, R - 18); sy = a.y < T ? T : B; }
+    const dx = a.x - sx, dy = a.y - sy;
+    const d = horiz ? `M${sx},${sy} C${sx + dx * .5},${sy} ${a.x - dx * .3},${a.y} ${a.x},${a.y}`
+                    : `M${sx},${sy} C${sx},${sy + dy * .5} ${a.x},${a.y - dy * .3} ${a.x},${a.y}`;
+    c._path.setAttribute('d', d);
+    c._path.style.strokeDashoffset = 1 - lineT;
+    const lineA = lineT * dim * (1 - away) * (.35 + .65 * a.vis);
+    c._path.style.opacity = c.classList.contains('on') ? 1 : lineA * .6;
+    c._hs.style.opacity = lineT * (1 - away) * (.3 + .7 * a.vis);
+    c._hs.style.pointerEvents = lineT > .5 && away < .5 ? 'auto' : 'none';
+    c._hs.style.transform = `translate(${a.x}px,${a.y}px)`;
+  });
+}
+requestAnimationFrame(frame);
+</script>
+
+<!-- ===================== three.js car ===================== -->
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const MODEL = 'https://cdn.jsdelivr.net/gh/mrdoob/three.js@r160/examples/models/gltf/ferrari.glb';
+const AO = 'https://cdn.jsdelivr.net/gh/mrdoob/three.js@r160/examples/models/gltf/ferrari_ao.png';
+const BODY_COLOR = getComputedStyle(document.documentElement).getPropertyValue('--vib-brand-band').trim(); // VIB navy
+const SCAN_COLOR = getComputedStyle(document.documentElement).getPropertyValue('--vib-accent').trim();
+
+const canvas = document.getElementById('car3d'), stage = document.getElementById('stage');
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' }); }
+catch (e) { document.documentElement.classList.add('no3d'); throw e; }
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.0;
+renderer.localClippingEnabled = true;
+
+const scene = new THREE.Scene();
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(renderer), 0.04).texture;
+const camera = new THREE.PerspectiveCamera(26, 1, 0.1, 100);
+camera.position.set(0, 2.5, 11.5);
+const LOOK = new THREE.Vector3(0, 0.45, 0);
+camera.lookAt(LOOK);
+
+const rig = new THREE.Group(), car = new THREE.Group();
+rig.add(car); scene.add(rig);
+
+function resize() {
+  const w = stage.clientWidth, h = stage.clientHeight;
+  renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
+}
+resize(); addEventListener('resize', resize);
+
+// scan band (two clipping planes) + glowing scan sheet
+const LEN = 4.6;                         // normalised car length (z axis)
+const clipLocal = [new THREE.Plane(), new THREE.Plane()], clipWorld = [new THREE.Plane(), new THREE.Plane()];
+const wireMat = new THREE.MeshBasicMaterial({ color: SCAN_COLOR, wireframe: true, transparent: true, opacity: 0, depthWrite: false, clippingPlanes: clipWorld });
+let sheet, dims = { W: 2, H: 1.2 };
+const anchors = {};
+let ready = false;
+
+const draco = new DRACOLoader().setDecoderPath('https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/libs/draco/gltf/');
+const loader = new GLTFLoader().setDRACOLoader(draco);
+loader.load(MODEL, gltf => {
+  const model = gltf.scene.children[0];
+  const body = new THREE.MeshPhysicalMaterial({ color: BODY_COLOR, metalness: 0.9, roughness: 0.38, clearcoat: 1, clearcoatRoughness: 0.04 });
+  const details = new THREE.MeshStandardMaterial({ color: 0xe9ebf0, metalness: 1, roughness: 0.35 });
+  const glass = new THREE.MeshPhysicalMaterial({ color: 0x0b0e18, metalness: 0.2, roughness: 0.05, transparent: true, opacity: 0.62 });
+  const set = (n, m) => { const o = model.getObjectByName(n); if (o) o.material = m; };
+  set('body', body); ['rim_fl', 'rim_fr', 'rim_rr', 'rim_rl', 'trim'].forEach(n => set(n, details)); set('glass', glass);
+
+  // normalise: length along z = LEN, sitting on y = 0, centred
+  const box = new THREE.Box3().setFromObject(model), size = box.getSize(new THREE.Vector3());
+  const s = LEN / Math.max(size.x, size.z);
+  model.scale.multiplyScalar(s);
+  const box2 = new THREE.Box3().setFromObject(model), c = box2.getCenter(new THREE.Vector3());
+  model.position.sub(new THREE.Vector3(c.x, box2.min.y, c.z));
+  const sz = box2.getSize(new THREE.Vector3()); dims = { W: sz.x, H: sz.y };
+
+  // x-ray wireframe twins, only visible inside the scan band
+  const meshes = []; model.traverse(o => o.isMesh && meshes.push(o));
+  meshes.forEach(o => { const w = new THREE.Mesh(o.geometry, wireMat); w.renderOrder = 3; o.add(w); });
+
+  // soft contact shadow from the baked AO texture
+  const ao = new THREE.TextureLoader().load(AO);
+  const shadow = new THREE.Mesh(new THREE.PlaneGeometry(0.655 * 4, 1.3 * 4), new THREE.ShaderMaterial({
+    uniforms: { map: { value: ao } }, transparent: true, depthWrite: false,
+    vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.); }',
+    fragmentShader: 'uniform sampler2D map; varying vec2 vUv; void main(){ float a = (1. - texture2D(map, vUv).r) * .8; gl_FragColor = vec4(.06,.07,.14,a); }'
+  }));
+  shadow.rotation.x = -Math.PI / 2; shadow.renderOrder = 2; model.add(shadow);
+  const holder = new THREE.Group(); holder.rotation.y = Math.PI; holder.add(model); car.add(holder);   // model ships facing -z
+
+  // scan sheet
+  sheet = new THREE.Mesh(new THREE.PlaneGeometry(dims.W * 1.5, dims.H * 1.8), new THREE.ShaderMaterial({
+    uniforms: { a: { value: 0 }, col: { value: new THREE.Color(SCAN_COLOR) } }, transparent: true, depthWrite: false, side: THREE.DoubleSide,
+    vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.); }',
+    fragmentShader: 'uniform float a; uniform vec3 col; varying vec2 vUv; void main(){ float e = smoothstep(0.,.25,vUv.x)*smoothstep(1.,.75,vUv.x)*smoothstep(0.,.2,vUv.y)*smoothstep(1.,.6,vUv.y); gl_FragColor = vec4(col, e*.32*a); }'
+  }));
+  sheet.position.y = dims.H * 0.75; car.add(sheet);
+
+  // anchor points (front of the model faces +z)
+  const L = LEN, H = dims.H, W = dims.W;
+  const def = {
+    front:     [[0, H * .32, L * .5],     [0, 0, 1]],
+    hood:      [[0, H * .62, L * .3],     [0, 1, .4]],
+    cabin:     [[-W * .12, H * .8, L * .04], [0, 1, 0]],
+    roof:      [[0, H * .97, -L * .1],    [0, 1, 0]],
+    rear:      [[W * .38, H * .42, -L * .44], [1, .2, -1]],
+    rearplate: [[0, H * .4, -L * .5],     [0, 0, -1]],
+  };
+  for (const [k, [p, n]] of Object.entries(def)) {
+    const o = new THREE.Object3D(); o.position.set(...p); car.add(o);
+    anchors[k] = { o, n: new THREE.Vector3(...n).normalize(), yaw: Math.atan2(p[0], p[2]) };
+  }
+  ready = true;
+}, undefined, () => document.documentElement.classList.add('no3d'));
+
+const tmp = new THREE.Vector3(), tmpN = new THREE.Vector3(), camDir = new THREE.Vector3();
+let yaw = -0.7, scanFlash = 0;
+const lerp = (a, b, t) => a + (b - a) * t, clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const smooth = (a, b, v) => { const t = clamp((v - a) / (b - a)); return t * t * (3 - 2 * t); };
+const wrapNear = (a, ref) => a + Math.round((ref - a) / (Math.PI * 2)) * Math.PI * 2;
+
+window.CAR = {
+  frame({ sp, mx, my, hoverAnchor, scanP, mobile, time, reduce }) {
+    const w = stage.clientWidth, h = stage.clientHeight;
+    if (!ready) { renderer.render(scene, camera); return null; }
+
+    // where the car sits: right of the hero copy, then centre stage
+    const k = smooth(.03, .2, sp);
+    const fit = Math.min(1, camera.aspect / 1.15);
+    const heroPos = mobile ? [0, -2.25, .52] : [1.95, -0.05, .86];
+    const stagePos = mobile ? [0, -0.15, 1] : [0, -0.1, 1];
+    const scale = mobile ? lerp(heroPos[2], Math.max(fit * 1.05, .5), k) : lerp(heroPos[2], stagePos[2], k) * Math.max(fit, .72);
+    rig.position.set(lerp(heroPos[0], stagePos[0], k), lerp(heroPos[1], stagePos[1], k), 0);
+    rig.scale.setScalar(scale);
+
+    // yaw: scroll-scrubbed turntable + mouse; hovering a card turns that part to camera
+    let ty = -0.75 + smooth(.12, .98, sp) * Math.PI * 1.75 + mx * 0.22 + (reduce ? 0 : Math.sin(time * .35) * .05);
+    if (hoverAnchor && anchors[hoverAnchor] && !['cabin', 'roof'].includes(hoverAnchor)) ty = wrapNear(0.5 - anchors[hoverAnchor].yaw, yaw);
+    yaw += (ty - yaw) * 0.07;
+    car.rotation.y = yaw;
+    car.rotation.x = my * 0.03;
+
+    // scan sweep front -> rear
+    const z = lerp(LEN / 2 + .25, -LEN / 2 - .25, scanP), band = .55;
+    const on = scanP > 0 && scanP < 1;
+    wireMat.opacity += ((on ? .85 : 0) - wireMat.opacity) * .2;
+    clipLocal[0].set(new THREE.Vector3(0, 0, -1), z + band * .1);    // keep z <= z+.05
+    clipLocal[1].set(new THREE.Vector3(0, 0, 1), -(z - band));        // keep z >= z-band
+    car.updateMatrixWorld();
+    clipLocal.forEach((p, i) => clipWorld[i].copy(p).applyMatrix4(car.matrixWorld));
+    if (sheet) { sheet.position.z = z; sheet.material.uniforms.a.value += ((on ? 1 : 0) - sheet.material.uniforms.a.value) * .2; }
+
+    renderer.render(scene, camera);
+
+    // project anchors for the HTML overlay
+    const out = {};
+    camera.getWorldPosition(camDir);
+    for (const [key, a] of Object.entries(anchors)) {
+      a.o.getWorldPosition(tmp);
+      tmpN.copy(a.n).applyQuaternion(car.getWorldQuaternion(new THREE.Quaternion()));
+      const facing = tmpN.dot(camDir.clone().sub(tmp).normalize());
+      const p = tmp.clone().project(camera);
+      out[key] = { x: (p.x + 1) / 2 * w, y: (1 - p.y) / 2 * h, vis: clamp(facing * 3 + .5) };
+    }
+    return out;
+  }
+};
+</script>
+</body>
+</html>

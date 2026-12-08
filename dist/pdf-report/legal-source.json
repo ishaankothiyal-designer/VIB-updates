@@ -1,0 +1,199 @@
+{
+  "fileKey": "ODVqeHOKoErQkpeb3fmSQN",
+  "sourcePage": "1532:4273",
+  "notes": [
+    "Extracted read-only from Figma source frames. Preserve the source's sample facts and duplicated fields.",
+    "Source detail page says 6 pending challans worth ₹15,000; source report summary says 4 worth ₹10,000. Do not silently reconcile.",
+    "Legal source has a 2025 group with case dates in 2023. Preserve the exact source content.",
+    "The source Legal history page 5 Civil case repeats Disposed date; preserved here.",
+    "Source footer is stacked Vehicle / Information / Bureau with page number; destination can restyle to approved single-line footer.",
+    "Each source page has decorative stamp text 2026 / VIB / CERTIFIED; no image fills were found."
+  ],
+  "pages": [
+    {
+      "pageNumber": 4,
+      "sourceId": "1532:9085",
+      "sourceName": "Ownership details/ transferrability details/ vehicle modification",
+      "size": [595, 842],
+      "footer": "4/17",
+      "sections": [
+        {
+          "title": "Ownership details",
+          "layout": "two-column paired fields",
+          "rows": [
+            [{"label": "Owner", "value": "Raj Kumar Singh"}, {"label": "Registration date", "value": "30 June, 2014"}],
+            [{"label": "Ownership number", "value": "1"}, {"label": "Registration place", "value": "Noida, Uttar Pradesh"}],
+            [{"label": "Ownership type", "value": "Individual"}, {"label": "Fitness validity", "value": "31 March, 2039"}],
+            [{"label": "Estimated kms/year", "value": "6,666 kms"}, {"label": "PUCC validity", "value": "31 March, 2024"}]
+          ]
+        },
+        {
+          "title": "Transferability details",
+          "layout": "label-value rows",
+          "rows": [
+            {"label": "Blacklisted", "value": "No"},
+            {"label": "NOC issue date", "value": "30 June, 2014"},
+            {"label": "Court hearing appearance required", "value": "No"},
+            {"label": "Hypothecation (vehicle loan)", "value": "Yes & HDFC Bank Pvt. Ltd."}
+          ]
+        },
+        {
+          "title": "Vehicle modification",
+          "layout": "label-value rows",
+          "rows": [
+            {"label": "Converted (Commercial ownership to private) ", "value": "No"},
+            {"label": "Migration (Re-registered in another state)", "value": "No"},
+            {"label": "Adapted for Special Use (Example differently abled)", "value": "No"}
+          ]
+        }
+      ]
+    },
+    {
+      "pageNumber": 5,
+      "sourceId": "1532:9455",
+      "sourceName": "Legal history 2",
+      "size": [595, 842],
+      "footer": "5/17",
+      "title": "Legal history",
+      "overview": [
+        [{"label": "Criminal cases", "value": "1"}, {"label": "Civil case", "value": "2"}],
+        [{"label": "Road accidents", "value": "None reported"}, {"label": "Theft cases: ", "value": "None reported"}],
+        [{"label": "Compensation cases ", "value": "None reported"}, {"label": "Other cases", "value": "None reported"}]
+      ],
+      "groups": [
+        {
+          "year": "2025",
+          "count": "Total cases: 2",
+          "cases": [
+            {
+              "title": "Criminal case (1)",
+              "fields": [
+                {"label": "Accident date", "value": "16 June, 2023"},
+                {"label": "Filing date", "value": "17 June, 2023"},
+                {"label": "Place", "value": "New Delhi"},
+                {"label": "Violation", "value": "Minor Traffic Violation"},
+                {"label": "Legal position", "value": "Accused"},
+                {"label": "FIR number", "value": "FIR 123/2023"},
+                {"label": "FIR summary:", "value": "Signal jumping incident"},
+                {"label": "Acts/Sections", "value": "IPC, Section 279"}
+              ]
+            },
+            {
+              "title": "Civil case (1)",
+              "fields": [
+                {"label": "Filing date", "value": "1 July, 2023"},
+                {"label": "Disposed date", "value": "1 December, 2023"},
+                {"label": "Violation", "value": "Contract dispute"},
+                {"label": "Disposed date", "value": "1 December, 2023"},
+                {"label": "Legal position", "value": "Respondent"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pageNumber": 6,
+      "sourceId": "1532:9588",
+      "sourceName": "Legal history",
+      "size": [595, 842],
+      "footer": "6/17",
+      "title": null,
+      "groups": [
+        {
+          "year": "2024",
+          "count": "Total cases: 1",
+          "cases": [
+            {
+              "title": "Civil case (1)",
+              "fields": [
+                {"label": "Filing date", "value": "1 July, 2023"},
+                {"label": "Disposal date", "value": "1 December, 2023"},
+                {"label": "Violation", "value": "Contract dispute"},
+                {"label": "Legal position", "value": "Respondent"},
+                {"label": "CNR number", "value": "CNR123/2023"},
+                {"label": "Disposal summary", "value": "Settled by mutual agreement"},
+                {"label": "Order judgement summary", "value": "Case disposed with mutual settlement"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pageNumber": 7,
+      "sourceId": "1532:10309",
+      "sourceName": "Challan history",
+      "size": [595, 842],
+      "footer": "7/17",
+      "title": "Pending Challans",
+      "callout": {
+        "headline": "Total 6 pending challans worth ₹15,000",
+        "description": "Clear before ownership transfer",
+        "action": "Pay now"
+      },
+      "groups": [
+        {
+          "year": "2025",
+          "count": "Pending challans: 3",
+          "records": [
+            {
+              "dateAndId": "12 Oct 2025 • Challan No: #1234567345",
+              "violation": "OVER SPEED (Light Motor Vehicle) (112/183 MV ACT)",
+              "location": "NH-24 Akshardham, Sarai Kale Khan, New Delhi, 122003",
+              "amount": "₹2,500",
+              "status": "Pending"
+            },
+            {
+              "dateAndId": "30 Aug 2025 • Challan No: #1234567345",
+              "violation": "OVER SPEED (Light Motor Vehicle)",
+              "location": "NH-24 Akshardham, Sarai Kale Khan, New Delhi, 122003",
+              "amount": "₹2,500",
+              "status": "Pending"
+            },
+            {
+              "dateAndId": "23 Jun 2025 • Challan No: #1234567345",
+              "violation": "OVER SPEED",
+              "location": "NH-24 Akshardham, Sarai Kale Khan, New Delhi, 122003",
+              "amount": "₹2,500",
+              "status": "Referred to court"
+            }
+          ]
+        },
+        {
+          "year": "2024",
+          "count": "Pending challans: 2",
+          "records": [
+            {
+              "dateAndId": "11 Mar 2024 • Challan No: #1234567345",
+              "violation": "OVER SPEED (112/183 MV ACT)",
+              "location": "NH-24 Akshardham, Sarai Kale Khan, New Delhi, 122003",
+              "amount": "₹2,500",
+              "status": "Referred to court"
+            },
+            {
+              "dateAndId": "02 Jan 2024 • Challan No: #1234567345",
+              "violation": "OVER SPEED (Light Motor Vehicle) (112/183 MV ACT)",
+              "location": null,
+              "amount": "₹2,500",
+              "status": "Pending"
+            }
+          ]
+        },
+        {
+          "year": "2023",
+          "count": "Pending challan: 1",
+          "records": [
+            {
+              "dateAndId": "18 Oct 2023 • Challan No: #1234567345",
+              "violation": "OVER SPEED (Light Motor Vehicle) (112/183 MV ACT)",
+              "location": "NH-24 Akshardham, Sarai Kale Khan, New Delhi, 122003",
+              "amount": "₹2,500",
+              "status": "Pending"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

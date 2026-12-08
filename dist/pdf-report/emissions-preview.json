@@ -1,0 +1,16 @@
+{
+  "illustrative": true,
+  "test_readings": {
+    "Carbon monoxide · idle": "0.12%",
+    "Hydrocarbons · idle": "80 ppm",
+    "Carbon monoxide · high idle": "0.08%",
+    "Lambda · high idle": "1.01"
+  },
+  "co2": {
+    "value_g_per_km": 129,
+    "scale_min_g_per_km": 0,
+    "scale_max_g_per_km": 225,
+    "illustrative_scale": true
+  },
+  "provenance": "User requested populated vehicle-column values and a continuous CO2 gradient bar for the design preview. These are illustrative values, not measured PUC readings or a certified vehicle-specific CO2 figure. The 129 g/km value and 0–225+ display scale follow the supplied visual reference; no Indian CO2 class or tax band is assigned."
+}

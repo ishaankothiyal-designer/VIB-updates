@@ -1,0 +1,18 @@
+{
+  "source": {
+    "url": "https://www.figma.com/design/ODVqeHOKoErQkpeb3fmSQN/VIB---Vehicle-Information-Bureau?node-id=2525-24457",
+    "node_id": "2525:24457",
+    "note": "Original SVG assets downloaded from the user-supplied Figma reference. User confirmed these should be icons only, with no clickable links.",
+    "button_size_px": 32,
+    "button_radius_px": 8,
+    "icon_size_px": 20,
+    "gap_px": 12
+  },
+  "channels": [
+    {"key": "facebook", "label": "Facebook"},
+    {"key": "x", "label": "X"},
+    {"key": "instagram", "label": "Instagram"},
+    {"key": "youtube", "label": "YouTube"},
+    {"key": "linkedin", "label": "LinkedIn"}
+  ]
+}

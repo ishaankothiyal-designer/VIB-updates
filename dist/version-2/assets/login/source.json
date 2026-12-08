@@ -1,0 +1,14 @@
+{
+  "figma_file": "ODVqeHOKoErQkpeb3fmSQN",
+  "screen": "2385:43128",
+  "login_modal": "2385:43535",
+  "illustration": "2385:43538",
+  "source": "Figma MCP temporary asset exports downloaded locally",
+  "desktop_size": [
+    720,
+    424
+  ],
+  "mobile": "Single-column form; illustration hidden below 620px",
+  "reuse": "Existing VIB navy logo, cart seal and semantic VIB roles. No installed runtime Code Connect icon package; close uses a native text button.",
+  "authentication": "UI preview only. No OTP delivery or account authentication. Preview code 123456 enables local navigation; no phone number stored."
+}

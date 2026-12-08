@@ -1,0 +1,44 @@
+/* Continuation of the approved light editorial report. */
+:root{--vib-error:#B42318;--vib-error-bg:#FFF1EE}
+.contents{gap:10pt}.contents-group{padding-top:15pt;padding-bottom:15pt}.contents-row{line-height:22pt}.contents-group.last{padding-bottom:17pt}.contents-group.last .contents-row{line-height:23pt}
+.interior-page{padding:34pt 24pt 88pt;display:flex;flex-direction:column}
+.report-header{padding:0 12pt;margin-bottom:20pt;flex:none}
+.report-header .eyebrow{font-size:8pt;letter-spacing:1.3pt}
+.report-header h1{font-size:30pt;line-height:1.18;margin-top:9pt;letter-spacing:-.8pt}
+.report-header .report-copy{margin-top:10pt;max-width:515pt;font-size:10.5pt;line-height:1.55}
+.report-body{display:flex;flex-direction:column;gap:12pt;min-height:0}
+.report-card{padding:20pt;flex:none;break-inside:avoid}
+.card-heading{display:flex;align-items:center;justify-content:space-between;gap:16pt;margin-bottom:16pt}
+.card-heading h2{font-family:Plex,Arial,sans-serif;font-size:14pt;line-height:1.35;font-weight:600;letter-spacing:0}
+.report-copy{font-size:11pt;line-height:1.6;color:var(--vib-secondary)}
+.report-copy+.report-copy{margin-top:9pt}
+.report-card .report-copy+dl,.report-card .report-copy+table{margin-top:14pt}
+.report-card .report-copy+section,.report-card .report-copy+.metric-grid{margin-top:16pt}
+.kv-grid{display:grid;gap:16pt 20pt}
+.kv-grid.cols-1{grid-template-columns:1fr}.kv-grid.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.kv-grid.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.kv-grid.cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.kv-grid dt{font-size:9pt;line-height:1.45;color:var(--vib-secondary);margin-bottom:5pt}
+.kv-grid dd{font-size:11.5pt;line-height:1.45;font-weight:600;color:var(--vib-text);overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.kv-grid+.kv-grid{margin-top:18pt;padding-top:18pt;border-top:1px solid var(--vib-line)}
+.report-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:10pt;line-height:1.5;text-align:left}
+.report-table th{font-size:8.5pt;font-weight:500;color:var(--vib-secondary);padding:0 10pt 10pt 0;border-bottom:1px solid var(--vib-line);vertical-align:bottom}
+.report-table td{padding:10pt 10pt 10pt 0;vertical-align:top;border-bottom:1px solid var(--vib-line);overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.report-table th:last-child,.report-table td:last-child{padding-right:0}.report-table tbody tr:last-child td{border-bottom:0;padding-bottom:0}
+.report-table td:first-child{color:var(--vib-heading)}
+.report-table.compact td{padding-top:8pt;padding-bottom:8pt;font-size:9.5pt}.report-table.compact th{font-size:8pt}
+.status-pill{display:inline-flex;align-items:center;width:max-content;max-width:100%;gap:4pt;padding:2pt 6pt;font-size:8.5pt;line-height:1.35;font-weight:600;border-radius:3pt;background:var(--vib-base);color:var(--vib-secondary);vertical-align:middle}
+.status-pill.attention{background:var(--vib-attention-bg);color:var(--vib-attention)}
+.status-pill.success{background:var(--vib-success-bg);color:var(--vib-success)}
+.metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.metric-grid>div{padding-right:16pt}.metric-grid>div+div{padding-left:16pt;border-left:1px solid var(--vib-line)}
+.metric-grid small{display:block;font-size:9pt;color:var(--vib-secondary);margin-bottom:6pt}.metric-grid strong{font-size:22pt;line-height:1.2;font-weight:600;color:var(--vib-heading)}
+.subsection-title{display:flex;align-items:center;justify-content:space-between;gap:12pt;font-size:12pt;font-weight:600;color:var(--vib-heading);margin-bottom:12pt}
+.report-divider{height:1px;background:var(--vib-line);margin:16pt 0}
+.card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12pt}
+.card-grid>.report-card{min-width:0}
+.report-note{font-size:9pt;line-height:1.5;color:var(--vib-secondary)}
+.dense .report-header{margin-bottom:16pt}.dense .report-card{padding:17pt 20pt}.dense .card-heading{margin-bottom:12pt}.dense .report-body{gap:10pt}
+.dense .kv-grid{gap:11pt 20pt}.dense .kv-grid dt{font-size:8.5pt;margin-bottom:3pt}.dense .kv-grid dd{font-size:10pt}
+.dense .report-table{font-size:9.5pt}.dense .report-table td{padding-top:8pt;padding-bottom:8pt}
+.dense .report-copy{font-size:10pt;line-height:1.5}
+.interior-page a{color:var(--vib-heading);text-underline-offset:3pt}
+@media print{.interior-page{display:flex}}

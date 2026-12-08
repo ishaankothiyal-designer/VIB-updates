@@ -1,0 +1,19 @@
+{
+  "status": "draft; user-supplied, not independently verified",
+  "updated": "2026-12-02",
+  "claims": [
+    {
+      "section": "why",
+      "card": "Odometer rollback",
+      "figure": "Approximately 35,000 km average hidden mileage in rolled-back odometers in India",
+      "evidence": "Pending user validation; no dataset or methodology supplied."
+    },
+    {
+      "section": "why",
+      "card": "Structural damage",
+      "figure": "Around 1 in 4 cars checked on VIB carry a damage record",
+      "evidence": "Pending user validation; no VIB data or methodology supplied."
+    }
+  ],
+  "current_usage": "Removed from landing-shell copy on 02 December 2026 at user request; retained here as historical draft claims only."
+}
