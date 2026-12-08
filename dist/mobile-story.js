@@ -1,7 +1,18 @@
 (()=>{
  const stage=document.querySelector('#stage'),deck=document.querySelector('#deck');if(!stage||!deck)return;
  const media=matchMedia('(max-width:820px)'),cards=[...deck.children];
- const intro=stage.querySelector('.car-intro h2'),originalIntro=intro.innerHTML,service=deck.querySelector('.c-service'),visits=service.querySelector('.big'),graph=service.querySelector('svg'),years=service.querySelector('.days');
+ function syncIllustrations(){
+  const groups=[['.p-odo','.odometer-scene'],['.c-flood','.flood-visual,.flood-warning-icons'],['.c-service','svg,.days'],['.p-chal','.challan-print-visual'],['.p-legal','.legal-visual']];
+  groups.forEach(([selector,visuals])=>{
+   const card=deck.querySelector(selector),existing=card.querySelector('.mobile-illustration-slot');
+   if(!media.matches){if(existing)existing.replaceWith(...existing.childNodes);return}
+   if(existing)return;
+   const nodes=[...card.querySelectorAll(visuals)],area=document.createElement('div');area.className='mobile-illustration-slot';
+   nodes[0].before(area);area.append(...nodes);
+  });
+ }
+
+ const intro=stage.querySelector('.car-intro h2'),originalIntro=intro.innerHTML;
  const indicator=document.createElement('div');indicator.className='mobile-card-indicator';indicator.setAttribute('aria-hidden','true');indicator.innerHTML=cards.map(()=>'<i></i>').join('');stage.append(indicator);
  const state=window.VIBMobileStory={index:0,progress:0,vehicleBox:null,fitCards};
  const challan=deck.querySelector('.p-chal'),sum=challan.querySelector('.record-summary'),sumText=sum.firstChild,small=sum.querySelector('small'),alert=challan.querySelector('.record-alert');
@@ -25,7 +36,7 @@
  function measure(){fitCards();if(!media.matches){state.vehicleBox=null;return}const a=slot.getBoundingClientRect(),b=stage.getBoundingClientRect();state.vehicleBox={x:a.left-b.left,y:a.top-b.top,width:a.width,height:a.height}}
  function select(){if(!media.matches)return;const position=deck.scrollLeft,step=cards[0].offsetWidth+12;state.progress=Math.max(0,Math.min(cards.length-1,position/step));state.index=Math.round(state.progress);cards.forEach((card,i)=>card.classList.toggle('mobile-check-active',i===state.index));[...indicator.children].forEach((dot,i)=>dot.classList.toggle('active',i===state.index));deck.setAttribute('aria-label',`Vehicle checks, ${state.index+1} of ${cards.length}. Swipe horizontally to explore.`)}
  deck.addEventListener('scroll',select,{passive:true});deck.addEventListener('keydown',event=>{if(!media.matches||!['ArrowLeft','ArrowRight'].includes(event.key))return;event.preventDefault();const next=Math.max(0,Math.min(cards.length-1,state.index+(event.key==='ArrowRight'?1:-1)));deck.scrollTo({left:next*(cards[0].offsetWidth+12),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'})});
- function apply(){if(media.matches){sumText.textContent='₹3,500 ';small.textContent='total outstanding · 2 challans';alert.textContent='2 unpaid challans found in 1 year';intro.innerHTML='<span>Let’s see what a used car</span><span class="mobile-condition-line">condition can look like</span>';years.after(visits);deck.tabIndex=0;deck.setAttribute('role','region');select()}else{[sumText.textContent,small.textContent,alert.textContent]=originalChallan;intro.innerHTML=originalIntro;graph.before(visits);deck.removeAttribute('tabindex');deck.removeAttribute('role');deck.removeAttribute('aria-label');deck.scrollLeft=0}measure()}
+ function apply(){syncIllustrations();if(media.matches){sumText.textContent='₹3,500 ';small.textContent='total outstanding · 2 challans';alert.textContent='2 unpaid challans found in 1 year';intro.innerHTML='<span>Let’s see what a used car</span><span class="mobile-condition-line">condition can look like</span>';deck.tabIndex=0;deck.setAttribute('role','region');select()}else{[sumText.textContent,small.textContent,alert.textContent]=originalChallan;intro.innerHTML=originalIntro;deck.removeAttribute('tabindex');deck.removeAttribute('role');deck.removeAttribute('aria-label');deck.scrollLeft=0}measure()}
  new ResizeObserver(measure).observe(slot);media.addEventListener('change',apply);window.addEventListener('resize',measure);apply();
 })();
 

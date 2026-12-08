@@ -12,9 +12,7 @@
   sessionStorage.setItem('vib-cart-plan',express?'express':'standard');
  }
  document.querySelectorAll('[name="report-option"]').forEach(input=>input.addEventListener('change',update));
- const inspection=document.querySelector('.cart-inspection-button');
- inspection.addEventListener('click',()=>{const added=inspection.getAttribute('aria-pressed')!=='true';inspection.setAttribute('aria-pressed',String(added));inspection.textContent=added?'✓ Inspection added':'＋ Add Inspection';document.querySelector('#inspection-message').hidden=!added;document.querySelector('.cart-buy').disabled=added});
- const payment=document.querySelector('#cart-payment');document.querySelector('.cart-bill .cart-buy').addEventListener('click',()=>payment.showModal());
+ const payment=document.querySelector('#cart-payment');document.querySelector('.cart-action-bar .cart-buy').addEventListener('click',()=>payment.showModal());
  payment.querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>payment.close()));
  update();
 })();

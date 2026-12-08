@@ -1,4 +1,4 @@
-// One three-flip introduction per page load, while site assets load behind it.
+// One two-flip introduction per page load, while site assets load behind it.
 (async()=>{
  const root=document.documentElement,loader=document.getElementById('vib-page-loader');
  if(!loader)return;
@@ -50,7 +50,7 @@
    const coin=loader.querySelector('.vib-loader-coin');
    const shadow=loader.querySelector('.vib-coin-shadow');
    // Each cycle finishes its flip before the slower, face-on shine begins.
-   for(let cycle=0;cycle<3&&!finished;cycle++){
+   for(let cycle=0;cycle<2&&!finished;cycle++){
     shadow.animate([{transform:'scaleX(1)',opacity:.12},{transform:'scaleX(.55)',opacity:.07,offset:.5},{transform:'scaleX(1)',opacity:.12}],{duration:1000,easing:'ease-in-out'});
     const fromAngle=cycle*180,toAngle=(cycle+1)*180;
     await coin.animate([

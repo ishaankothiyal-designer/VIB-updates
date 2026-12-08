@@ -1,10 +1,6 @@
+@import url("site-fonts.css");
 /* Theme layer only. Layout, sections, content and scroll choreography come
    directly from the shared VHR_Landing.html, not the earlier VIB websites. */
-@font-face{font-family:'IBM Plex Sans';src:url('assets/fonts/plex-regular.ttf') format('truetype');font-weight:400;font-display:swap}
-@font-face{font-family:'IBM Plex Sans';src:url('assets/fonts/plex-semibold.ttf') format('truetype');font-weight:600 700;font-display:swap}
-@font-face{font-family:'Libre Baskerville';src:url('assets/fonts/libre-regular.ttf') format('truetype');font-weight:400;font-display:swap}
-@font-face{font-family:'IBM Plex Serif';src:url('assets/fonts/plex-serif.woff2');font-weight:600;font-display:swap}
-@font-face{font-family:'Barlow Semi Condensed';src:url('assets/fonts/barlow.woff2');font-weight:600;font-display:swap}
 :root{--r-lg:16px;--r-md:14px;--shadow:0 1px 2px color-mix(in srgb,var(--vib-heading) 5%,transparent),0 12px 40px -12px color-mix(in srgb,var(--vib-heading) 15%,transparent)}
 html{scroll-padding-top:84px}body{font-family:'IBM Plex Sans',Arial,sans-serif;color:var(--vib-text);background:var(--vib-bg)}
 .wrap{width:min(1260px,100% - 64px)}
