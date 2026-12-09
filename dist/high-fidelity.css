@@ -657,8 +657,8 @@ body:has(#sample-modal[open]){overflow:hidden}
 /* Supplied side-view flood illustration, shown without animated lights. */
 #deck .flood-visual{width:280px;max-width:100%;aspect-ratio:2/1;margin:0 auto 12px;overflow:hidden}
 #deck .flood-visual>img{display:block;width:100%;height:auto}
-#deck .c-flood .record-summary{font-size:24px}
-#deck .c-flood .record-summary small{display:inline;margin-left:6px}
+#deck .c-flood .record-summary,#deck .c-acc .record-summary,#deck .c-service .record-summary{font-size:24px}
+#deck .c-flood .record-summary small,#deck .c-acc .record-summary small,#deck .c-service .record-summary small{display:inline;margin-left:6px}
 #deck .c-flood .record-alert{margin-block:12px 0}
 #deck .c-flood .record-list{margin-top:12px}
 @media(max-height:700px){#deck .flood-visual{width:220px}}
@@ -881,7 +881,7 @@ body:has(#sample-modal[open]){overflow:hidden}
 @media(max-height:780px) and (min-width:821px){.hero h1{font-size:calc(clamp(46px,4.2vw,60px) - 10px)}}
 
 /* Match the odometer finding strip beneath the accident diagram. */
-#deck .c-acc .acc-damage-alert{margin:0 0 12px}
+#deck .c-acc .acc-damage-alert{margin:12px 0 0}
 
 /* Service findings and challan alerts share the odometer error-strip treatment. */
 #deck .c-service svg{margin-top:20px;flex-shrink:0}
@@ -1030,3 +1030,30 @@ body:has(#sample-modal[open]){overflow:hidden}
 @keyframes legal-gavel-tap{0%,16%{transform:rotate(14deg)}36%{transform:rotate(-6deg)}50%{transform:rotate(8deg)}68%{transform:rotate(-6deg)}85%,100%{transform:rotate(0)}}
 @keyframes legal-tap-impact{0%,28%,45%,60%,80%,100%{opacity:0}36%,68%{opacity:1}}
 @media(max-width:820px){#deck .legal-visual{width:min(100%,260px);margin-bottom:12px}}
+
+/* Fit the accident illustration inside the shared card without shrinking its text. */
+@media(min-width:821px){
+ #deck .c-acc .acc-map{display:flex;align-items:center;justify-content:center;height:180px;margin:0 0 12px}
+ #deck .c-acc .acc-car-portrait{scale:1;transform:scale(.65);transform-origin:center}
+}
+@media(min-width:821px) and (max-height:700px){
+ #deck .c-acc .acc-map{height:90px}
+ #deck .c-acc .acc-car-portrait{transform:scale(.33)}
+}
+
+/* Full-report download sits beside the synchronized page counter. */
+#sample-modal .report-reader-download{color:var(--vib-on-brand);font:500 14px/20px 'IBM Plex Sans',sans-serif;white-space:nowrap;text-underline-offset:4px}
+#sample-modal .report-reader-download:focus-visible{outline:3px solid var(--vib-focus);outline-offset:4px}
+@media(max-width:620px){#sample-modal .report-reader-toolbar{flex-wrap:wrap;gap:4px 8px}#sample-modal .report-reader-toolbar>div{flex:1;min-width:0}#sample-modal .report-reader-download{font-size:12px}#sample-modal .report-reader-status{order:4;flex-basis:100%;text-align:right}}
+
+/* Size the Flooding illustration while retaining the shared top padding. */
+#why .diagnostic-art img[src$="realistic/flooding-rain-transparent.png"]{scale:.945;transform-origin:top center}
+
+/* Rotate the complete accident diagram so its front faces left. */
+#stage #deck .c-acc .acc-car-portrait{rotate:-90deg;scale:1.44}
+
+/* Keep the inspection grid visible beyond the enlarged car and rear impact area. */
+#stage #deck .c-acc .acc-map{box-sizing:content-box;padding-block:12px}
+
+.hero .upfront-report-checks .finding-tick{display:inline-flex;align-items:center;justify-content:center;height:22px}
+.hero .upfront-report-checks .finding-tick svg{display:block;flex-shrink:0}

@@ -302,4 +302,53 @@
 }
 
 /* Certification progress follows the visible card width and has a clearer gap. */
-@media(max-width:820px){#how .steps-track{width:calc(100% - 48px);margin-bottom:16px}}
+@media(max-width:820px){#how .steps-track{width:calc(100% - 48px);margin-inline:auto;margin-bottom:16px}}
+
+/* Mobile finding cards: shared heading, alert and record-row treatment. */
+@media(max-width:820px){
+ #stage #deck .card .record-heading .lbl{font-size:20px;line-height:24px}
+ #stage #deck .card .record-alert:not(.record-success){display:flex;align-items:center;box-sizing:border-box;font:600 14px/16px 'IBM Plex Sans',sans-serif;height:48px;min-height:48px;max-height:48px!important;padding:8px 10px!important;margin:8px 0 16px!important}
+ #stage #deck .card .record-alert:not(.record-success)+*{margin-top:0!important}
+ #stage #deck .record-list strong,#stage #deck .record-list strong span,#stage #deck .odometer-records td:last-child,#stage #deck .record-details dd{font-weight:600}
+ #stage #deck :is(.odometer-scene,.flood-visual,.flood-warning-icons,.challan-print-visual,.legal-visual),#stage #deck .c-service svg{scale:1.1;transform-origin:center}
+}
+
+/* Keep clear space around mobile illustrations and their following summaries. */
+@media(max-width:820px){
+ #stage #deck .card .record-heading{margin-bottom:0}
+ #stage #deck .card :is(.odometer-scene,.flood-visual,.acc-map,.challan-print-visual,.legal-visual),#stage #deck .c-service svg{margin-block:16px}
+ #stage #deck .flood-warning-icons{margin-block:8px 16px}
+ #stage #deck .c-service .days{margin-bottom:8px}
+ #stage #deck .card .record-summary{margin-top:0;margin-bottom:8px}
+ /* Start the receipt only when its card is actually presented. */
+ #stage #deck .p-chal .challan-receipt-paper{animation:none}
+ #stage[data-mobile-cards-visible="true"] #deck .p-chal.mobile-check-active .challan-receipt-paper{animation:challan-print 1.6s cubic-bezier(.22,1,.36,1) .15s both}
+}
+@media(max-width:820px) and (prefers-reduced-motion:reduce){
+ #stage #deck :is(.p-chal,.p-legal) .record-alert{animation:none!important;opacity:1;visibility:visible}
+}
+
+/* Equal illustration slots align the summaries across mobile finding cards. */
+@media(max-width:820px){
+ #stage #deck .card .mobile-illustration-slot{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;height:clamp(128px,20svh,176px);min-height:clamp(128px,20svh,176px);margin:16px 0;flex-shrink:0}
+ #stage #deck .card .mobile-illustration-slot>*{margin:0!important;flex-shrink:0}
+ #stage #deck .c-flood .mobile-illustration-slot{gap:8px}
+ #stage #deck .c-flood .mobile-illustration-slot .flood-warning-icons{padding:0}
+}
+
+/* Mobile illustrations and year labels share the graph's coordinate system. */
+@media(max-width:820px){
+ #stage #deck .c-flood .flood-warning-icons{height:40px}
+ #stage #deck .c-flood .flood-warning-icons>*{width:40px;height:34px;flex-basis:40px;object-fit:contain}
+ #stage #deck .p-legal .legal-visual{scale:1.32}
+ #stage #deck .c-service svg{width:100%;height:auto;max-height:none;aspect-ratio:210/64}
+ #stage #deck .c-service .days{position:relative;display:block;align-self:stretch;width:100%;height:18px;line-height:18px;scale:1.1;transform-origin:center}
+ #stage #deck .c-service .days span{position:absolute;top:0;transform:translateX(-50%)}
+ #stage #deck .c-service .days span:nth-child(1){left:3.809524%}
+ #stage #deck .c-service .days span:nth-child(2){left:22.095238%}
+ #stage #deck .c-service .days span:nth-child(3){left:40.380952%}
+ #stage #deck .c-service .days span:nth-child(4){left:58.666667%}
+ #stage #deck .c-service .days span:nth-child(5){left:76.952381%}
+ #stage #deck .c-service .days span:nth-child(6){left:95.238095%}
+ #stage #deck .card:not(.p-odo) .record-alert{opacity:1!important;visibility:visible;animation:none!important;transform:none!important}
+}

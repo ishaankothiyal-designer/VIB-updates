@@ -1,42 +1,33 @@
 <!doctype html>
-<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>VIB · Website versions</title>
-<style>*{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden}iframe{display:block;width:100%;height:100%;border:0;background:#fff}</style></head><body><iframe id="website-preview" title="VIB website — Version 3" allow="fullscreen"></iframe>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cars24 · Vehicle History Report</title>
+<style>*{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden}iframe{display:block;width:100%;height:100%;border:0;background:#fff}</style>
+</head>
+<body>
+<iframe id="website-preview" title="Cars24 vehicle history website" src="website.html" allow="fullscreen"></iframe>
 <script>
 (()=>{
-history.scrollRestoration='manual';
-if(location.hash)history.replaceState(null,'',location.pathname+location.search);
-scrollTo({top:0,left:0,behavior:'instant'});
-const frame=document.querySelector('#website-preview');let current;
-const source=version=>version==='1'?'version-1/index.html':version==='2'?'version-2/index.html':'website.html?preview=2ac8b262f910';
-function syncSwitch(){
- frame.contentDocument?.querySelectorAll('[data-version]').forEach(link=>{link.href=new URL('?version='+link.dataset.version+location.hash,location.href).href;if(link.dataset.version===current)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current')});
-}
-function showVersion(){
- const requested=new URLSearchParams(location.search).get('version');
- const version=['1','2','3'].includes(requested)?requested:'3';
- if(current!==version){current=version;frame.title='VIB website — Version '+version;const destination=new URL(source(version)+location.hash,location.href).href;if(frame.getAttribute('src'))frame.contentWindow.location.replace(destination);else frame.src=destination;}
- else {syncSwitch();if(frame.contentWindow.location.hash!==location.hash)frame.contentWindow.location.hash=location.hash;}
-}
-frame.addEventListener('load',()=>{
- const doc=frame.contentDocument;
- const style=doc.createElement('style');style.textContent=`
- .version-switch{display:flex;align-items:center;gap:2px;padding:3px;border:1px solid var(--vib-border);border-radius:10px;background:var(--vib-surface);font:600 13px/1.4 'IBM Plex Sans',sans-serif;justify-self:end;flex-shrink:0}
- .version-switch a{display:grid;place-items:center;width:30px;min-height:30px;border-radius:7px;color:var(--vib-text-secondary);text-decoration:none}
- .version-switch a[aria-current="page"]{background:var(--vib-action);color:var(--vib-on-action)}
- .version-switch a:focus-visible{outline:2px solid var(--vib-focus);outline-offset:2px}
- .nav .nav-in{grid-template-columns:minmax(0,1fr) auto minmax(84px,1fr) auto;column-gap:20px}
- .version-switch-floating{position:fixed;right:20px;top:20px;z-index:60}
- @media(max-width:1100px) and (min-width:821px){.nav .nav-in{column-gap:12px}.nav .nav-links{gap:14px}.nav .shared-logo{white-space:normal;max-width:220px}}
- @media(max-width:1200px){.nav .nav-in{grid-template-columns:minmax(0,1fr) auto auto;column-gap:12px}.nav .version-switch{grid-row:1;grid-column:3}.nav .shared-logo{white-space:normal;min-width:0}.nav .shared-logo-seal{flex-shrink:0}}
- @media(max-width:420px){.nav .nav-in{column-gap:8px}.nav .shared-logo{font-size:11px;gap:6px}.nav .shared-logo>span:last-child{max-width:106px}.version-switch a{width:26px;min-height:28px}.version-switch{padding:2px}}
- `;doc.head.append(style);
- const nav=doc.createElement('nav');nav.className='version-switch';nav.setAttribute('aria-label','Website version');
- nav.innerHTML='<a data-version="1" aria-label="Version 1" title="Version 1">1</a><a data-version="2" aria-label="Version 2" title="Version 2">2</a><a data-version="3" aria-label="Version 3" title="Version 3">3</a>';
- const header=doc.querySelector('.nav-in');if(header)header.append(nav);else {nav.classList.add('version-switch-floating');doc.body.append(nav)}
- nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',event=>{if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;event.preventDefault();history.pushState(null,'','?version='+link.dataset.version+location.hash);showVersion()}));
- syncSwitch();
- frame.contentWindow.addEventListener('hashchange',()=>{history.replaceState(null,'','?version='+current+frame.contentWindow.location.hash);syncSwitch()});
-});
-window.addEventListener('popstate',showVersion);window.addEventListener('hashchange',showVersion);showVersion();
+ history.scrollRestoration='manual';
+ const url=new URL(location.href);
+ url.searchParams.delete('version');
+ url.hash='';
+ history.replaceState(null,'',url.pathname+url.search);
+ scrollTo({top:0,left:0,behavior:'instant'});
+ const frame=document.querySelector('#website-preview');
+ frame.addEventListener('load',()=>{
+  frame.contentWindow.addEventListener('hashchange',()=>{
+   history.replaceState(null,'',location.pathname+location.search+frame.contentWindow.location.hash);
+  });
+ });
+ function syncHash(){
+  if(frame.contentWindow.location.hash!==location.hash)frame.contentWindow.location.hash=location.hash;
+ }
+ window.addEventListener('popstate',syncHash);
+ window.addEventListener('hashchange',syncHash);
 })();
-</script></body></html>
+</script>
+</body>
+</html>

@@ -4,7 +4,17 @@
     "repository": "https://github.com/pankajrana25/VIB-updated",
     "commit": "61cf948edec25853c8b27d09dc8ee93a9c795daa",
     "source": "dist/",
-    "destination": "dist/"
+    "destination": "dist/",
+    "sample_report": {
+      "source": "dist/pdf-report/web-preview.html",
+      "source_sha256": "b5329440cbc9e913136cd6cd0965ef8bb90e4358a9795468ef016eff0bc0514c",
+      "pdf": "dist/assets/sample/Cars24-Full-Sample-Report.pdf",
+      "pdf_sha256": "88517f01ff760d893427dc6fef77c96f6bdab2d9dd551ee087f62506cc4660a6",
+      "page_previews": "dist/assets/sample/full-report/",
+      "pages": 23,
+      "exported_on": "2026-12-08",
+      "method": "Chromium print styles, A4 PDF with matching page and thumbnail previews"
+    }
   },
   "pdf_report": {
     "repository": "https://github.com/pankajrana25/VIB-PDF-Report",
@@ -12,5 +22,38 @@
     "source": "v3/",
     "destination": "dist/pdf-report/"
   },
-  "preservation": "Canonical source bytes copied without content edits. Earlier shared versions remain in Git history and the local dated backup."
+  "preservation": "Canonical source bytes copied without content edits. Earlier shared versions remain in Git history and the local dated backup.",
+  "authored_assets": [
+    {
+      "destination": "dist/assets/risks/realistic/flooding-rain.png",
+      "source": "User-provided attachment: codex-clipboard-eda6a6be-9683-4e48-8d02-28839b7974b3.png",
+      "imported_on": "2026-12-08",
+      "sha256": "de44bc3c2ef5c27b1931912ef515d3854cc78977b67dd3d433a04b7eba074e32",
+      "usage": "Flooding card in Small details. Expensive consequences.",
+      "preservation": "Original PNG bytes copied without edits."
+    },
+    {
+      "destination": "dist/assets/risks/realistic/flooding-rain-transparent.png",
+      "source": "Background extraction via imagegen from user-provided flooding-rain.png",
+      "imported_on": "2026-12-08",
+      "sha256": "6485dcf4fd49876474d1aa14dee246be696ec705e22d5d201bdf3b73d83cda98",
+      "usage": "Flooding card in Small details. Expensive consequences.",
+      "preservation": "Generated PNG copied with alpha transparency unchanged."
+    },
+    {
+      "destination": "dist/assets/login/car-buyer-report.png",
+      "source": "User-provided attachment: codex-clipboard-5be27b69-8c07-4fe0-8b7a-901139d992a9.png",
+      "imported_on": "2026-12-08",
+      "sha256": "a51c93d3a95a385fb59624df6325bbb594f283292183088c1bcca46414cdf462",
+      "usage": "Login and OTP popup photo with HTML logo and white text overlay",
+      "preservation": "Original PNG bytes copied without edits."
+    },
+    {
+      "destination": "dist/assets/login/car-buyer-report-extended.png",
+      "source": "imagegen upward extension of user-provided car-buyer-report.png",
+      "imported_on": "2026-12-08",
+      "sha256": "f73308eebf8570add3db330396052039d868e935b4c1f29d56ee6426198a98fb",
+      "usage": "Login/OTP background extended with garage ceiling above the subject"
+    }
+  ]
 }
