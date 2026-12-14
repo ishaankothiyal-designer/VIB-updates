@@ -23,4 +23,4 @@ Update source-provenance.json with each canonical import. Keep changes scoped to
 
 Earlier shared website versions remain in Git history and the V5/V6 tags. Full clones, final source archives, SHA-256 manifests and a pre-migration Git bundle are stored in the local VIB updates workspace. All earlier project prototypes, designs, QA, research and the old checkout are archived locally under `VIB updates/archive/2026-12-08/previous-project-work/`; archived work is historical. No current backend, score-model or production-readiness claim is implied by importing these files.
 
-The import was checked for byte equality across all canonical published files. HTML resource references are checked separately from browser and print behavior.
+The import was checked for byte equality across all canonical published files. HTML resource references are checked separately from browser and print behaviors.
